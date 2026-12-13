@@ -481,6 +481,60 @@
     });
   }
 
+  function openDeleteHomeworkModal(hw, isRemoteMode, onDelete) {
+    var B = global.ClassBilingual;
+    var html =
+      '<h2 style="margin:0 0 10px; font-size:1.3rem;">Xóa bài tập · <span class="zh-inline" style="color:var(--cinnabar);">删除作业</span></h2>' +
+      '<p style="margin:0 0 14px; font-size:0.94rem; color:var(--ink-secondary);">Bạn có chắc muốn xóa bài tập: <strong style="color:var(--ink-primary);">' +
+      B.escapeHtml(hw.title && hw.title.vi) +
+      "</strong>?</p>" +
+      '<form id="hw-delete-form" class="hw-form">' +
+      (isRemoteMode
+        ? '<div class="hw-form-group" style="background:rgba(185,28,28,0.06); padding:10px 12px; border-radius:10px; border:1px solid rgba(185,28,28,0.22);">' +
+          '  <label for="hw-del-pin">Mã PIN quản trị lớp * (để xóa cho cả lớp)</label>' +
+          '  <input id="hw-del-pin" type="password" class="input-field" style="background:#fff;" required value="' + B.escapeHtml(getSessionPin()) + '" placeholder="Nhập mã PIN quản trị (VD: 202688)" />' +
+          "</div>"
+        : "") +
+      '  <div id="hw-del-error" style="color:var(--cinnabar); font-size:0.86rem;"></div>' +
+      '  <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:4px;">' +
+      '    <button type="button" class="btn btn-secondary btn-sm" data-modal-close>Hủy</button>' +
+      '    <button type="submit" class="btn btn-primary btn-sm" id="hw-del-submit-btn">Xác nhận xóa</button>' +
+      "  </div>" +
+      "</form>";
+
+    global.ClassModal.open(html, {
+      ariaLabel: "Xác nhận xóa bài tập",
+      onMount: function (modalRoot) {
+        var form = modalRoot.querySelector("#hw-delete-form");
+        var pinInput = modalRoot.querySelector("#hw-del-pin");
+        var errEl = modalRoot.querySelector("#hw-del-error");
+        var submitBtn = modalRoot.querySelector("#hw-del-submit-btn");
+        if (!form) return;
+
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+          var pin = pinInput ? pinInput.value.trim() : "";
+          if (isRemoteMode && !pin) {
+            errEl.textContent = "Vui lòng nhập mã PIN quản trị.";
+            return;
+          }
+          submitBtn.disabled = true;
+          submitBtn.textContent = "Đang xóa...";
+          Promise.resolve(onDelete(hw.id, pin))
+            .then(function () {
+              if (pin) setSessionPin(pin);
+              global.ClassModal.close();
+            })
+            .catch(function (err) {
+              submitBtn.disabled = false;
+              submitBtn.textContent = "Xác nhận xóa";
+              errEl.textContent = err.message || "Không xóa được bài tập.";
+            });
+        });
+      }
+    });
+  }
+
   function openHomeworkModal(hw, isDone, isRemoteMode, callbacks) {
     var B = global.ClassBilingual;
     var reqsHtml = (hw.requirements || []).length
@@ -830,8 +884,9 @@
             '        <span class="badge ' + statusBadge + '">' + B.escapeHtml(hw.status) + "</span>" +
             '        <span class="badge badge-jade">' + B.escapeHtml(hw.subject) + " · " + B.escapeHtml(hw.level) + "</span>" +
             "      </div>" +
-            '      <div style="display:flex; gap:6px; align-items:center;">' +
+            '      <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">' +
             '        <button type="button" class="icon-btn btn-sm" style="padding:5px 10px; font-size:0.78rem;" data-hw-edit="' + B.escapeHtml(hw.id) + '" title="Chỉnh sửa bài tập" data-cursor="Sửa">✎ Sửa</button>' +
+            '        <button type="button" class="icon-btn btn-sm" style="padding:5px 10px; font-size:0.78rem; color:var(--cinnabar);" data-hw-delete="' + B.escapeHtml(hw.id) + '" title="Xóa bài tập" data-cursor="Xóa">✕ Xóa</button>' +
             '        <button type="button" class="hw-check-btn ' + (isDone ? "is-checked" : "") + '" data-hw-toggle="' + B.escapeHtml(hw.id) + '" data-cursor="Đánh dấu">' +
             (isDone ? "✓ Đã làm" : "○ Chưa làm") +
             "        </button>" +
@@ -874,9 +929,20 @@
         });
       });
 
+      listEl.querySelectorAll("[data-hw-delete]").forEach(function (btn) {
+        btn.addEventListener("click", function (event) {
+          event.stopPropagation();
+          var id = btn.getAttribute("data-hw-delete");
+          var hw = items.find(function (item) {
+            return item.id === id;
+          });
+          if (hw) openDeleteHomeworkModal(hw, isRemoteActive(), handleDeleteItem);
+        });
+      });
+
       listEl.querySelectorAll("[data-hw-card]").forEach(function (card) {
         card.addEventListener("click", function (event) {
-          if (event.target.closest("[data-hw-toggle], [data-hw-edit], [data-speak-zh]")) return;
+          if (event.target.closest("[data-hw-toggle], [data-hw-edit], [data-hw-delete], [data-speak-zh]")) return;
           var id = card.getAttribute("data-hw-card");
           var hw = items.find(function (item) {
             return item.id === id;
