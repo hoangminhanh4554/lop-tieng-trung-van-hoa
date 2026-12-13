@@ -1,0 +1,86 @@
+[
+  {
+    "id": "hw-01",
+    "title": {
+      "vi": "Luyện phát âm 4 thanh điệu & Cặp âm dễ nhầm (z/c/s - zh/ch/sh)",
+      "zh": "声调与平翘舌音练习",
+      "pinyin": "Shēngdiào yǔ Píngqiàoshéyīn Liànxí"
+    },
+    "subject": "Ngữ âm",
+    "level": "HSK 1",
+    "assignedDate": "11/12/2026",
+    "dueDate": "16/12/2026 · 21:00",
+    "status": "Sắp hạn",
+    "summary": "Ghi âm đọc 15 cặp từ phân biệt âm đầu lưỡi trước và đầu lưỡi sau uốn lưỡi, kèm đọc đoạn hội thoại chào hỏi.",
+    "requirements": [
+      "Đọc chậm từng âm 2 lần: zī/zhī, cā/chā, sān/shān, sì/shì.",
+      "Đọc thuộc đoạn hội thoại Bài 2 với tốc độ tự nhiên và chú ý biến điệu thanh 3.",
+      "Nộp tệp ghi âm (.mp3/.m4a) đặt tên theo cú pháp: HoTen_BT01."
+    ],
+    "submissionNote": "Gửi tệp ghi âm vào nhóm Zalo tổ hoặc link Google Drive của lớp.",
+    "resourceUrl": "#folders/root-study"
+  },
+  {
+    "id": "hw-02",
+    "title": {
+      "vi": "Tập viết 20 chữ Hán chủ đề Gia đình trên giấy ô Mễ",
+      "zh": "汉字书写练习：我的家人",
+      "pinyin": "Hànzì Shūxiě Liànxí: Wǒ de Jiārén"
+    },
+    "subject": "Chữ Hán",
+    "level": "HSK 1",
+    "assignedDate": "12/12/2026",
+    "dueDate": "19/12/2026 · 18:00",
+    "status": "Đang mở",
+    "summary": "Thực hành viết đúng thứ tự bút thuận (ngang trước sổ sau, phẩy trước mác sau) cho 20 chữ cơ bản: 家, 爸, 妈, 哥, 姐, 爱, 和...",
+    "requirements": [
+      "Mỗi chữ viết tối thiểu 2 dòng trên mẫu giấy ô Mễ (米字格).",
+      "Ghi rõ phiên âm Pinyin và nghĩa tiếng Việt ở đầu mỗi hàng.",
+      "Chụp ảnh rõ nét toàn trang giấy và đánh dấu 3 chữ bạn tự thấy viết đẹp nhất."
+    ],
+    "submissionNote": "Nộp bản giấy trực tiếp đầu giờ Thứ Bảy hoặc tải ảnh lên thư mục nộp bài.",
+    "resourceUrl": "#folders/study-hanzi"
+  },
+  {
+    "id": "hw-03",
+    "title": {
+      "vi": "Bài tập ngữ pháp: Đặt câu với 把 (bǎ), 比 (bǐ) và 了 (le)",
+      "zh": "语法造句练习",
+      "pinyin": "Yǔfǎ Zàojù Liànxí"
+    },
+    "subject": "Ngữ pháp",
+    "level": "HSK 2",
+    "assignedDate": "10/12/2026",
+    "dueDate": "21/12/2026 · 23:59",
+    "status": "Đang mở",
+    "summary": "Hoàn thành phiếu bài tập 12 câu chuyển đổi sang câu chữ 把 và viết 5 câu so sánh về thời tiết hoặc ẩm thực.",
+    "requirements": [
+      "Ôn lại slide Bài 8 trong Thư mục Học tập > Giáo trình & Từ vựng HSK.",
+      "Mỗi cấu trúc tự đặt thêm 3 câu ví dụ gắn với sinh hoạt hàng ngày.",
+      "Chú ý vị trí phủ định 没/不 trong câu chữ 把."
+    ],
+    "submissionNote": "Điền vào Google Form hoặc nộp bản PDF ghi chú.",
+    "resourceUrl": "#folders/study-hsk"
+  },
+  {
+    "id": "hw-04",
+    "title": {
+      "vi": "Tìm hiểu ngắn: Giới thiệu 1 món ăn hoặc lễ hội Trung Hoa yêu thích",
+      "zh": "中华文化小分享",
+      "pinyin": "Zhōnghuá Wénhuà Xiǎo Fēnxiǎng"
+    },
+    "subject": "Văn hóa",
+    "level": "Văn hóa",
+    "assignedDate": "13/12/2026",
+    "dueDate": "26/12/2026 · 14:30",
+    "status": "Đang mở",
+    "summary": "Chuẩn bị phần trình bày ngắn 3–5 phút bằng tiếng Việt kèm 5 từ khóa tiếng Trung (có Pinyin) cho buổi sinh hoạt văn hóa cuối tháng.",
+    "requirements": [
+      "Chọn 1 chủ đề: Trà đạo, Thư pháp, Tết Đoan Ngọ, Trung Thu hoặc Bát đại thái hệ.",
+      "Liệt kê ít nhất 5 từ vựng tiếng Trung liên quan kèm ví dụ câu.",
+      "Đăng ký chủ đề với Tổ trưởng để tránh trùng lặp trong cùng một tổ."
+    ],
+    "submissionNote": "Thuyết trình trực tiếp tại buổi sinh hoạt Thứ Bảy.",
+    "resourceUrl": "#folders/root-culture"
+  }
+]

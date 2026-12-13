@@ -1,0 +1,144 @@
+/* Custom Editorial Ink & Seal Cursor (chỉ kích hoạt trên thiết bị dùng chuột) */
+@media (pointer: fine) {
+  body.has-custom-cursor,
+  body.has-custom-cursor a,
+  body.has-custom-cursor button,
+  body.has-custom-cursor [role="button"],
+  body.has-custom-cursor .is-interactive {
+    cursor: none !important;
+  }
+
+  body.has-custom-cursor input,
+  body.has-custom-cursor textarea,
+  body.has-custom-cursor select {
+    cursor: text !important;
+  }
+
+  body.has-custom-cursor select {
+    cursor: pointer !important;
+  }
+}
+
+.custom-cursor-dot,
+.custom-cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0;
+  transform: translate3d(-100px, -100px, 0);
+  transition: opacity 180ms ease;
+  will-change: transform;
+}
+
+body.has-custom-cursor.cursor-visible .custom-cursor-dot,
+body.has-custom-cursor.cursor-visible .custom-cursor-ring {
+  opacity: 1;
+}
+
+.custom-cursor-dot {
+  width: 8px;
+  height: 8px;
+  margin-left: -4px;
+  margin-top: -4px;
+  border-radius: 50%;
+  background: var(--cinnabar);
+  box-shadow: 0 0 0 2px rgba(250, 246, 238, 0.85);
+  transition: width 150ms ease, height 150ms ease, margin 150ms ease, background 150ms ease, opacity 180ms ease;
+}
+
+.custom-cursor-ring {
+  width: 36px;
+  height: 36px;
+  margin-left: -18px;
+  margin-top: -18px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(185, 28, 28, 0.48);
+  background: rgba(212, 167, 60, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    width 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    height 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    margin 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    background 200ms ease,
+    border-color 200ms ease,
+    opacity 180ms ease;
+}
+
+.custom-cursor-label {
+  font-family: var(--font-vi);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--cinnabar-deep);
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 160ms ease, transform 160ms ease;
+  white-space: nowrap;
+}
+
+/* Trạng thái Hover lên phần tử tương tác */
+body.cursor-hover .custom-cursor-ring {
+  width: 48px;
+  height: 48px;
+  margin-left: -24px;
+  margin-top: -24px;
+  border-color: var(--gold);
+  background: rgba(212, 167, 60, 0.14);
+}
+
+body.cursor-hover .custom-cursor-dot {
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  margin-top: -3px;
+}
+
+body.cursor-has-label .custom-cursor-ring {
+  width: 64px;
+  height: 64px;
+  margin-left: -32px;
+  margin-top: -32px;
+  background: rgba(255, 253, 249, 0.92);
+  border-color: var(--cinnabar);
+  box-shadow: 0 8px 20px rgba(185, 28, 28, 0.16);
+}
+
+body.cursor-has-label .custom-cursor-dot {
+  opacity: 0 !important;
+}
+
+body.cursor-has-label .custom-cursor-label {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Hiệu ứng nhấn chuột (Click) */
+body.cursor-pressed .custom-cursor-ring {
+  transform-origin: center;
+  border-color: var(--cinnabar);
+  background: rgba(185, 28, 28, 0.16);
+}
+
+body.cursor-pressed .custom-cursor-dot {
+  width: 12px;
+  height: 12px;
+  margin-left: -6px;
+  margin-top: -6px;
+}
+
+/* Ẩn khi hover vào vùng nhập văn bản hoặc trên màn hình cảm ứng / giảm chuyển động */
+body.cursor-text .custom-cursor-dot,
+body.cursor-text .custom-cursor-ring {
+  display: none !important;
+}
+
+@media (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .custom-cursor-dot,
+  .custom-cursor-ring {
+    display: none !important;
+  }
+}

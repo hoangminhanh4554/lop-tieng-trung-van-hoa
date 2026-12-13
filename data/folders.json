@@ -1,0 +1,268 @@
+[
+  {
+    "id": "root-study",
+    "name": {
+      "vi": "Học tập & Giáo trình",
+      "zh": "学习资料",
+      "pinyin": "Xuéxí Zīliào"
+    },
+    "description": "Tổng hợp giáo trình Hán ngữ, từ vựng theo cấp độ HSK, ngữ pháp trọng tâm và tài liệu luyện nghe nói.",
+    "items": [
+      {
+        "id": "doc-pinyin-master",
+        "title": {
+          "vi": "Cẩm nang Ghép âm & Bốn thanh điệu Pinyin",
+          "zh": "汉语拼音声调指南",
+          "pinyin": "Hànyǔ Pīnyīn Shēngdiào Zhǐnán"
+        },
+        "type": "pdf",
+        "level": "Nhập môn",
+        "updatedAt": "2026-12-05",
+        "author": "Cô Nguyễn Minh Anh",
+        "summary": "Bảng tổng hợp 21 thanh mẫu, 36 vận mẫu và mẹo sửa lỗi phát âm hay gặp của người Việt (z/c/s, zh/ch/sh, thanh 3).",
+        "previewNotes": "Điểm nhấn: Phân biệt rõ nhóm âm đầu lưỡi trước (z, c, s) và đầu lưỡi sau uốn lưỡi (zh, ch, sh, r); quy tắc biến điệu của thanh 3 và chữ '一' (yī), '不' (bù).",
+        "url": "#doc-pinyin-master"
+      }
+    ],
+    "children": [
+      {
+        "id": "study-hsk",
+        "name": {
+          "vi": "Giáo trình & Từ vựng HSK",
+          "zh": "HSK 教材与词汇",
+          "pinyin": "HSK Jiàocái yǔ Cíhuì"
+        },
+        "description": "Bộ từ vựng, sách bài tập và đề thi thử theo khung năng lực HSK.",
+        "children": [],
+        "items": [
+          {
+            "id": "doc-hsk1-150",
+            "title": {
+              "vi": "150 Từ vựng cốt lõi HSK 1 (kèm Pinyin & Ví dụ)",
+              "zh": "HSK一级150核心词汇",
+              "pinyin": "HSK Yījí 150 Héxīn Cíhuì"
+            },
+            "type": "pdf",
+            "level": "HSK 1",
+            "updatedAt": "2026-12-10",
+            "author": "Cô Nguyễn Minh Anh",
+            "summary": "Chia theo 10 chủ đề giao tiếp: chào hỏi, gia đình, thời gian, mua sắm, số đếm và phương hướng.",
+            "previewNotes": "Mỗi từ vựng đi kèm từ loại, câu mẫu song ngữ và gợi ý bộ thủ để dễ ghi nhớ mặt chữ.",
+            "url": "#doc-hsk1-150"
+          },
+          {
+            "id": "doc-hsk2-grammar",
+            "title": {
+              "vi": "40 Cấu trúc ngữ pháp HSK 2 thường gặp",
+              "zh": "HSK二级常用语法",
+              "pinyin": "HSK Èrjí Chángyòng Yǔfǎ"
+            },
+            "type": "slide",
+            "level": "HSK 2",
+            "updatedAt": "2026-12-08",
+            "author": "Thầy Trần Gia Huy",
+            "summary": "Slide giảng dạy tuần 8: câu chữ 把, câu so sánh 比, trợ từ động thái 了/着/过 và bổ ngữ kết quả.",
+            "previewNotes": "Có bài tập điền từ kèm đáp án giải thích chi tiết ở 6 slide cuối.",
+            "url": "#doc-hsk2-grammar"
+          },
+          {
+            "id": "doc-hsk3-mock",
+            "title": {
+              "vi": "Bộ 5 đề thi thử HSK 3 chuẩn mới (Kèm Audio)",
+              "zh": "HSK三级模拟试卷",
+              "pinyin": "HSK Sānjí Mónǐ Shìjuàn"
+            },
+            "type": "audio",
+            "level": "HSK 3",
+            "updatedAt": "2026-11-28",
+            "author": "Lê Thảo Vy",
+            "summary": "Đề luyện kỹ năng Nghe – Đọc – Viết sát cấu trúc thi chính thức tại điểm thi.",
+            "previewNotes": "Thời lượng phần nghe 35 phút, có transcript song ngữ giúp tự kiểm tra lỗi sai.",
+            "url": "#doc-hsk3-mock"
+          }
+        ]
+      },
+      {
+        "id": "study-hanzi",
+        "name": {
+          "vi": "Chữ Hán & Bộ thủ",
+          "zh": "汉字与偏旁部首",
+          "pinyin": "Hànzì yǔ Piānpáng Bùshǒu"
+        },
+        "description": "Quy tắc viết bút thuận, 50 bộ thủ thông dụng và giấy tập viết ô mễ.",
+        "children": [],
+        "items": [
+          {
+            "id": "doc-radicals-50",
+            "title": {
+              "vi": "50 Bộ thủ thông dụng nhất & Mẹo chiết tự",
+              "zh": "五十个常见部首",
+              "pinyin": "Wǔshí gè Chángjiàn Bùshǒu"
+            },
+            "type": "note",
+            "level": "HSK 1-3",
+            "updatedAt": "2026-12-02",
+            "author": "Thầy Trần Gia Huy",
+            "summary": "Giải mã ý nghĩa gốc của bộ Nhân (亻), Thủy (氵), Tâm (忄), Ngôn (讠), Mộc (木), Hỏa (火)...",
+            "previewNotes": "Nhớ 50 bộ thủ này giúp bạn đoán được khoảng 65% nghĩa hoặc âm đọc của chữ Hán mới gặp.",
+            "url": "#doc-radicals-50"
+          },
+          {
+            "id": "doc-mizige",
+            "title": {
+              "vi": "Mẫu giấy tập viết chữ Hán ô Mễ (米字格) in A4",
+              "zh": "米字格练字纸模板",
+              "pinyin": "Mǐzìgé Liànzìzhǐ Múbǎn"
+            },
+            "type": "pdf",
+            "level": "Chung",
+            "updatedAt": "2026-11-15",
+            "author": "Phạm Đức Minh",
+            "summary": "Tệp PDF chuẩn in giấy A4 giúp căn chỉnh tỷ lệ nét chữ cân đối khi luyện viết tay.",
+            "previewNotes": "Gồm cả bản có ô mờ 1.5cm cho người mới và ô 1.2cm cho luyện tốc ký.",
+            "url": "#doc-mizige"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "root-culture",
+    "name": {
+      "vi": "Văn hóa Trung Hoa",
+      "zh": "中华文化",
+      "pinyin": "Zhōnghuá Wénhuà"
+    },
+    "description": "Kho tư liệu chuyên đề về thư pháp, lễ hội truyền thống, trà đạo, ẩm thực và nghệ thuật Trung Quốc.",
+    "items": [
+      {
+        "id": "doc-calligraphy-intro",
+        "title": {
+          "vi": "Nhập môn Văn phòng Tứ bảo & 5 thể Thư pháp",
+          "zh": "文房四宝与五大书体",
+          "pinyin": "Wénfáng Sìbǎo yǔ Wǔ Dà Shūtǐ"
+        },
+        "type": "note",
+        "level": "Văn hóa",
+        "updatedAt": "2026-12-09",
+        "author": "Nguyễn Hoàng Bảo",
+        "summary": "Tìm hiểu Bút – Mặc – Chỉ – Nghiên và đặc trưng thẩm mỹ của Triện, Lệ, Khải, Hành, Thảo.",
+        "previewNotes": "Người mới nên bắt đầu từ Khải thư (楷书) với nét chuẩn mực trước khi làm quen với Hành thư bay bổng.",
+        "url": "#doc-calligraphy-intro"
+      }
+    ],
+    "children": [
+      {
+        "id": "culture-festivals",
+        "name": {
+          "vi": "Lễ hội & Phong tục",
+          "zh": "传统节日与习俗",
+          "pinyin": "Chuántǒng Jiérì yǔ Xísú"
+        },
+        "description": "Các ngày lễ lớn trong năm theo nông lịch và ý nghĩa gia đình – cộng đồng.",
+        "children": [],
+        "items": [
+          {
+            "id": "doc-festivals-4",
+            "title": {
+              "vi": "Tứ đại lễ hội truyền thống: Xuân Tiết, Thanh Minh, Đoan Ngọ, Trung Thu",
+              "zh": "中国四大传统节日",
+              "pinyin": "Zhōngguó Sì Dà Chuántǒng Jiérì"
+            },
+            "type": "slide",
+            "level": "Văn hóa",
+            "updatedAt": "2026-11-30",
+            "author": "Vũ Ngọc Linh",
+            "summary": "Trình bày song ngữ nguồn gốc truyền thuyết, món ăn biểu trưng và câu chúc tiếng Trung tương ứng.",
+            "previewNotes": "Ví dụ: Tết Nguyên Đán có bánh chẻo (饺子), câu đối đỏ (春联); Trung Thu ngắm trăng (赏月) ăn bánh nướng.",
+            "url": "#doc-festivals-4"
+          }
+        ]
+      },
+      {
+        "id": "culture-tea-food",
+        "name": {
+          "vi": "Trà đạo & Ẩm thực Bát đại thái hệ",
+          "zh": "茶道与八大菜系",
+          "pinyin": "Chádào yǔ Bā Dà Càixì"
+        },
+        "description": "Khám phá tinh hoa trà Trung Hoa và 8 trường phái ẩm thực trứ danh.",
+        "children": [],
+        "items": [
+          {
+            "id": "doc-tea-6types",
+            "title": {
+              "vi": "Lục đại trà loại: Lục trà, Hồng trà, Ô Long, Bạch trà, Hoàng trà, Hắc trà",
+              "zh": "中国六大茶类科普",
+              "pinyin": "Zhōngguó Liù Dà Chálèi Kēpǔ"
+            },
+            "type": "note",
+            "level": "Văn hóa",
+            "updatedAt": "2026-12-06",
+            "author": "Trần Khánh Huyền",
+            "summary": "Phân biệt theo mức độ lên men, nhiệt độ nước pha và tên gọi các danh trà như Long Tỉnh, Thiết Quan Âm, Phổ Nhĩ.",
+            "previewNotes": "Kèm bộ từ vựng gọi trà và mời khách lịch sự bằng tiếng Trung (请喝茶 · Qǐng hē chá).",
+            "url": "#doc-tea-6types"
+          },
+          {
+            "id": "doc-8-cuisines",
+            "title": {
+              "vi": "Bản đồ 8 trường phái ẩm thực Trung Hoa (川·粤·鲁·苏...)",
+              "zh": "中华八大菜系地图",
+              "pinyin": "Zhōnghuá Bā Dà Càixì Dìtú"
+            },
+            "type": "link",
+            "level": "Văn hóa",
+            "updatedAt": "2026-12-01",
+            "author": "Đặng Quốc Khánh",
+            "summary": "Từ vị cay tê (麻辣) của Tứ Xuyên đến sự thanh tao tinh tế của Quảng Đông và Giang Tô.",
+            "previewNotes": "Tổng hợp tên 25 món ăn nổi tiếng kèm cách gọi món thực tế tại nhà hàng.",
+            "url": "#doc-8-cuisines"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "root-class",
+    "name": {
+      "vi": "Thông tin Lớp & Lịch trình",
+      "zh": "班级信息",
+      "pinyin": "Bānjí Xìnxī"
+    },
+    "description": "Nội quy lớp học, biểu mẫu đăng ký, kế hoạch hoạt động và các công cụ học tiếng Trung khuyên dùng.",
+    "items": [
+      {
+        "id": "doc-class-rules",
+        "title": {
+          "vi": "Nội quy & Quy ước học tập lớp Ngôn ngữ – Văn hóa Trung Quốc",
+          "zh": "班级公约与学习守则",
+          "pinyin": "Bānjí Gōngyuē yǔ Xuéxí Shǒuzé"
+        },
+        "type": "note",
+        "level": "Chung",
+        "updatedAt": "2026-09-10",
+        "author": "Ban Cán Sự Lớp",
+        "summary": "Quy định chuyên cần, quy trình xin nghỉ có phép, chia nhóm luyện nói và tinh thần hỗ trợ lẫn nhau.",
+        "previewNotes": "Mỗi tuần mỗi tổ luân phiên chuẩn bị 1 chủ đề văn hóa 10 phút đầu giờ thứ Bảy.",
+        "url": "#doc-class-rules"
+      },
+      {
+        "id": "doc-useful-tools",
+        "title": {
+          "vi": "Bộ công cụ tra từ điển & Luyện viết chữ Hán khuyên dùng",
+          "zh": "常用汉语学习工具推荐",
+          "pinyin": "Chángyòng Hànyǔ Gōngjù Tuījiàn"
+        },
+        "type": "link",
+        "level": "Chung",
+        "updatedAt": "2026-11-20",
+        "author": "Lê Thảo Vy",
+        "summary": "Tổng hợp Hanzii Dict, Pleco, DuChinese, và kênh podcast luyện nghe theo cấp độ HSK.",
+        "previewNotes": "Mẹo: Cài bộ gõ Pinyin trên điện thoại và máy tính để gõ chữ Hán hàng ngày trong nhóm chat lớp.",
+        "url": "#doc-useful-tools"
+      }
+    ],
+    "children": []
+  }
+]

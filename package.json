@@ -1,0 +1,10 @@
+{
+  "name": "chinese-class-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cổng thông tin lớp học Ngôn ngữ & Văn hóa Trung Quốc",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0",
+    "@netlify/functions": "^3.0.0"
+  }
+}
