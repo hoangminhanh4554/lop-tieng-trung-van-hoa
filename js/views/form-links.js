@@ -28,9 +28,26 @@
     return "badge-neutral";
   }
 
+  /**
+   * Chuyển chuỗi bài thu âm như "8-1, 8-3, 8-5" thành gợi ý tên file mp3 ("08_01.mp3, 08_03.mp3, 08_05.mp3").
+   */
+  function formatAudioTrackHint(audioTask) {
+    if (!audioTask) return "";
+    var matches = String(audioTask).match(/\d+\s*-\s*\d+/g);
+    if (!matches || !matches.length) return "";
+    var tracks = matches.map(function (pair) {
+      var parts = pair.split("-");
+      var l = String(parts[0].trim()).padStart(2, "0");
+      var t = String(parts[1].trim()).padStart(2, "0");
+      return l + "_" + t + ".mp3";
+    });
+    return "Tệp: " + tracks.join(", ");
+  }
+
   function renderFormLinks(container, data) {
     var B = global.ClassBilingual;
     var payload = data.formLinks || {};
+    var audioSources = payload.audioSources || {};
     var sharedLinks = payload.sharedLinks || [];
     var lessons = payload.lessons || [];
     var doneMap = getDoneLinks();
@@ -127,6 +144,7 @@
       gridEl.innerHTML = filtered
         .map(function (ls) {
           var bookBadge = ls.book === "Q1" ? "badge-cinnabar" : "badge-jade";
+          var bookAudioUrl = audioSources[ls.book] || "";
           var links = (ls.links || []).filter(function (l) {
             if (state.category !== "all" && l.category !== state.category) return false;
             if (state.onlyPending && doneMap[l.id]) return false;
@@ -155,8 +173,26 @@
               "</div>"
             : '<p style="margin:4px 0 0; font-size:0.85rem; color:var(--ink-muted);">Chưa có link Google Form cho mục đang lọc.</p>';
 
+          var trackHint = formatAudioTrackHint(ls.audioTask);
+          var audioHtml = "";
+          if (ls.audioTask && bookAudioUrl) {
+            audioHtml =
+              '<div class="fl-audio-strip">' +
+              '  <div>' +
+              '    <strong>🎧 Bài nghe / Thu âm:</strong> ' + B.escapeHtml(ls.audioTask) +
+              (trackHint ? '<div style="font-size:0.77rem; color:var(--ink-muted);">' + B.escapeHtml(trackHint) + "</div>" : "") +
+              "  </div>" +
+              '  <a href="' + B.escapeHtml(bookAudioUrl) + '" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="padding:5px 11px; font-size:0.78rem;" data-cursor="Nghe">Mở File nghe ' + B.escapeHtml(ls.book) + " ↗</a>" +
+              "</div>";
+          } else if (bookAudioUrl) {
+            audioHtml =
+              '<div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">' +
+              '  <span style="font-size:0.8rem; color:var(--ink-muted);">Luyện nghe bổ sung theo ' + (ls.book === "Q1" ? "Quyển 1" : "Quyển 2") + "</span>" +
+              '  <a href="' + B.escapeHtml(bookAudioUrl) + '" target="_blank" rel="noopener noreferrer" style="font-size:0.8rem; font-weight:700; color:var(--jade); text-decoration:none;" data-cursor="Nghe">🎧 File nghe ' + B.escapeHtml(ls.book) + " ↗</a>" +
+              "</div>";
+          }
+
           var extras = [];
-          if (ls.audioTask) extras.push("<strong>Thu âm:</strong> " + B.escapeHtml(ls.audioTask));
           if (ls.otherTask) extras.push("<strong>Khác:</strong> " + B.escapeHtml(ls.otherTask));
           if (ls.note) extras.push("<strong>Ghi chú:</strong> " + B.escapeHtml(ls.note));
 
@@ -174,8 +210,9 @@
             "    </div>" +
             linksHtml +
             "  </div>" +
-            (extras.length
-              ? '<div style="margin-top:12px; padding-top:10px; border-top:1px dashed var(--border-soft); font-size:0.83rem; color:var(--ink-secondary); display:flex; flex-direction:column; gap:3px;">' +
+            (audioHtml || extras.length
+              ? '<div style="margin-top:12px; padding-top:10px; border-top:1px dashed var(--border-soft); font-size:0.83rem; color:var(--ink-secondary); display:flex; flex-direction:column; gap:6px;">' +
+                audioHtml +
                 extras
                   .map(function (line) {
                     return "<div>" + line + "</div>";
@@ -197,10 +234,12 @@
 
     var sharedHtml = sharedLinks
       .map(function (item) {
+        var isAudio = (item.badge || "").indexOf("Audio") === 0;
+        var badgeClass = isAudio ? "badge-jade" : "badge-gold";
         return (
           '<a href="' + B.escapeHtml(item.url) + '" target="_blank" rel="noopener noreferrer" class="surface-card is-interactive" style="text-decoration:none; color:inherit; padding:16px 18px; display:flex; flex-direction:column; justify-content:space-between; gap:8px;" data-cursor="Mở">' +
           "  <div>" +
-          '    <span class="badge badge-gold">' + B.escapeHtml(item.badge) + "</span>" +
+          '    <span class="badge ' + badgeClass + '">' + B.escapeHtml(item.badge) + "</span>" +
           '    <h3 style="margin:8px 0 4px; font-size:0.98rem;">' + B.escapeHtml(item.title) + "</h3>" +
           '    <p style="margin:0; font-size:0.84rem; color:var(--ink-secondary);">' + B.escapeHtml(item.description) + "</p>" +
           "  </div>" +
@@ -214,7 +253,7 @@
       '<div class="container">' +
       '  <div class="section-head" style="margin-bottom:16px;">' +
       "    <div>" +
-      '      <h1 class="section-title" style="font-size:1.8rem;">Bài tập Link &amp; Google Form <span class="zh-display">在线作业链接</span></h1>' +
+      '      <h1 class="section-title" style="font-size:1.8rem;">Bài tập Link, Google Form &amp; File nghe <span class="zh-display">在线作业链接</span></h1>' +
       '      <p class="section-desc" id="fl-progress-label"></p>' +
       "    </div>" +
       '    <a href="#homework" class="btn btn-secondary btn-sm" data-cursor="Thông báo">Xem Thông báo bài tập →</a>' +

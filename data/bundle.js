@@ -271,6 +271,48 @@ window.CHINESE_CLASS_DATA = {
             "url": "#doc-mizige"
           }
         ]
+      },
+      {
+        "id": "study-listening",
+        "name": {
+          "vi": "File nghe Giáo trình (Quyển 1 & 2)",
+          "zh": "听力录音资源",
+          "pinyin": "Tīnglì Lùyīn Zīyuán"
+        },
+        "description": "Tổng hợp các đoạn ghi âm bài nghe Quyển 1 (Bài 01–15) và Quyển 2 trên OneDrive.",
+        "children": [],
+        "items": [
+          {
+            "id": "doc-audio-q1",
+            "title": {
+              "vi": "Bộ File nghe Giáo trình Hán ngữ Quyển 1 (Bài 01–15)",
+              "zh": "汉语教程第一册录音",
+              "pinyin": "Hànyǔ Jiàochéng Dì Yī Cè Lùyīn"
+            },
+            "type": "audio",
+            "level": "Quyển 1",
+            "updatedAt": "2026-12-14",
+            "author": "Lớp 26C5",
+            "summary": "Gồm 15 thư mục (Bài 01 đến Bài 15), mỗi bài chứa các tệp .mp3 đặt tên theo số bài và số đoạn (VD: 01_01.mp3, 01_13.mp3).",
+            "previewNotes": "Khi làm bài tập nghe hoặc bài tập đánh máy lại, mở thư mục Bài tương ứng và tìm đúng số track (VD: 1-13 -> Bài 01/01_13.mp3).",
+            "url": "https://1drv.ms/f/c/7a42e8c843163a61/IgDtfjaa728FQK2NHBXSyan-Ac1QtRAqQUaVTtKvstN0QsE?e=bKmQAM"
+          },
+          {
+            "id": "doc-audio-q2",
+            "title": {
+              "vi": "Bộ File nghe Giáo trình Hán ngữ Quyển 2",
+              "zh": "汉语教程第二册录音",
+              "pinyin": "Hànyǔ Jiàochéng Dì Èr Cè Lùyīn"
+            },
+            "type": "audio",
+            "level": "Quyển 2",
+            "updatedAt": "2026-12-14",
+            "author": "Lớp 26C5",
+            "summary": "Tổng hợp các đoạn ghi âm bài nghe phục vụ luyện nghe và bài tập Quyển 2.",
+            "previewNotes": "Mở trực tiếp thư mục OneDrive để nghe hoặc tải các đoạn ghi âm về máy ôn tập.",
+            "url": "https://1drv.ms/f/c/7a42e8c843163a61/IgDaWkXgoiV2QLpoTZNKOSH4AdYCM1ONMY4JD2_BV2tMNZY?e=S9jW4L"
+          }
+        ]
       }
     ]
   },
@@ -532,7 +574,25 @@ window.CHINESE_CLASS_DATA = {
   }
 ],
   formLinks: {
+  "audioSources": {
+    "Q1": "https://1drv.ms/f/c/7a42e8c843163a61/IgDtfjaa728FQK2NHBXSyan-Ac1QtRAqQUaVTtKvstN0QsE?e=bKmQAM",
+    "Q2": "https://1drv.ms/f/c/7a42e8c843163a61/IgDaWkXgoiV2QLpoTZNKOSH4AdYCM1ONMY4JD2_BV2tMNZY?e=S9jW4L"
+  },
   "sharedLinks": [
+    {
+      "id": "shared-audio-q1",
+      "title": "Kho File nghe Quyển 1 (Bài 01–15)",
+      "description": "Mở thư mục OneDrive chứa toàn bộ file .mp3 Quyển 1 (đặt tên dạng 01_01.mp3, 01_13.mp3...).",
+      "badge": "Audio · Q1",
+      "url": "https://1drv.ms/f/c/7a42e8c843163a61/IgDtfjaa728FQK2NHBXSyan-Ac1QtRAqQUaVTtKvstN0QsE?e=bKmQAM"
+    },
+    {
+      "id": "shared-audio-q2",
+      "title": "Kho File nghe Quyển 2",
+      "description": "Mở thư mục OneDrive chứa tổng hợp các đoạn ghi âm bài nghe của Giáo trình Quyển 2.",
+      "badge": "Audio · Q2",
+      "url": "https://1drv.ms/f/c/7a42e8c843163a61/IgDaWkXgoiV2QLpoTZNKOSH4AdYCM1ONMY4JD2_BV2tMNZY?e=S9jW4L"
+    },
     {
       "id": "shared-onedrive",
       "title": "Nộp bài thu âm, bài viết & file nghe",
