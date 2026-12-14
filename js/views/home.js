@@ -123,9 +123,9 @@
       '      <p class="hero-desc">' + B.escapeHtml(info.tagline) + "</p>" +
       '      <div class="hero-cta">' +
       '        <a href="#folders" class="btn btn-primary" data-cursor="Mở kho">Mở Thư mục Tài liệu</a>' +
-      '        <a href="#homework" class="btn btn-secondary" data-cursor="Bài tập">Bài tập về nhà</a>' +
-      '        <a href="#dictionary" class="btn btn-secondary" data-cursor="Tra từ">Tra Từ điển Trung</a>' +
-      '        <a href="#schedule" class="btn btn-secondary" data-cursor="Lịch học">Lịch học</a>' +
+      '        <a href="#form-links" class="btn btn-secondary" data-cursor="Google Form">Bài tập Link (Q1–Q2)</a>' +
+      '        <a href="#homework" class="btn btn-secondary" data-cursor="Bài tập">Thông báo bài tập</a>' +
+      '        <a href="#dictionary" class="btn btn-secondary" data-cursor="Tra từ">Tra Từ điển</a>' +
       "      </div>" +
       "    </div>" +
       '    <aside class="quote-card" id="home-quote-card">' +
@@ -160,8 +160,8 @@
       '  <section class="section-block">' +
       '    <div class="section-head">' +
       "      <div>" +
-      '        <h2 class="section-title">Giảng viên &amp; Ban Cán Sự <span class="zh-display">师生风采</span></h2>' +
-      '        <p class="section-desc">Bấm vào từng thẻ để xem tên chữ Hán, châm ngôn và đóng góp tài liệu.</p>' +
+      '        <h2 class="section-title">Thành viên Lớp 26C5 <span class="zh-display">同学风采</span></h2>' +
+      '        <p class="section-desc">Bấm vào từng thẻ để xem tên chữ Hán, Pinyin và thông tin học tập.</p>' +
       "      </div>" +
       '      <a href="#members" class="btn btn-secondary btn-sm" data-cursor="Danh bạ">Xem tất cả thành viên →</a>' +
       "    </div>" +

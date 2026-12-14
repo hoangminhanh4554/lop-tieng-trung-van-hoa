@@ -1,0 +1,402 @@
+{
+  "sharedLinks": [
+    {
+      "id": "shared-onedrive",
+      "title": "Nộp bài thu âm, bài viết & file nghe",
+      "description": "Thư mục OneDrive dùng để tải lên bài thu âm, bài tập viết tay và lấy file nghe đánh máy lại.",
+      "badge": "OneDrive",
+      "url": "https://1drv.ms/f/c/7a42e8c843163a61/IgBKz9_pyG17SKLCVK87ZWvtAUwJyKLwNXJdgRmzdtqzFGo?e=orgaQt"
+    },
+    {
+      "id": "shared-ta-feedback",
+      "title": "Nhận xét bài ghi âm của trợ giảng",
+      "description": "Bảng theo dõi góp ý phát âm và lỗi sai cho bài thu âm của lớp.",
+      "badge": "Google Sheets",
+      "url": "https://docs.google.com/spreadsheets/d/1uqjS_6nCqLwPJO6GqPK4LsYlLwMZRi57/edit?usp=drivesdk&ouid=106175136739576100959&rtpof=true&sd=true"
+    },
+    {
+      "id": "shared-q1-review",
+      "title": "Kho ôn tập Quyển 1",
+      "description": "Thư mục Google Drive tổng hợp tài liệu ôn tập cho Giáo trình Hán ngữ Quyển 1.",
+      "badge": "Google Drive",
+      "url": "https://drive.google.com/drive/folders/1Yjb-Z1uXu-2PlR2IUv65vNscyYK3wNif?usp=sharing"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "q1-b1",
+      "book": "Q1",
+      "lesson": "Bài 1",
+      "deadline": "24h00 ngày 13/09/2026",
+      "note": "Thu âm của bài 1 và bài 2 thu âm thành 1 file duy nhất.",
+      "audioTask": "1-13",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b1-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 1", "url": "https://forms.gle/vTPf6AwXjXPuCt958" }
+      ]
+    },
+    {
+      "id": "q1-b2",
+      "book": "Q1",
+      "lesson": "Bài 2",
+      "deadline": "24h00 ngày 13/09/2026",
+      "note": "",
+      "audioTask": "2-16, 2-17",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b2-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 2", "url": "https://forms.gle/mAiKLghGfYqfj5dr5" }
+      ]
+    },
+    {
+      "id": "q1-b3",
+      "book": "Q1",
+      "lesson": "Bài 3",
+      "deadline": "24h00 ngày 23/09/2026",
+      "note": "",
+      "audioTask": "3-1, 3-2, 3-3",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b3-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 3", "url": "https://forms.gle/iHrmYNp3R8E6duoy9" }
+      ]
+    },
+    {
+      "id": "q1-b4",
+      "book": "Q1",
+      "lesson": "Bài 4",
+      "deadline": "24h00 ngày 23/09/2026",
+      "note": "Bài test 4 đã làm ở trên lớp.",
+      "audioTask": "4-1, 4-2, 4-3, 4-4",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b4-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 4", "url": "https://forms.gle/SDrV9zY1PK5j5UsTA" }
+      ]
+    },
+    {
+      "id": "q1-b5",
+      "book": "Q1",
+      "lesson": "Bài 5",
+      "deadline": "24h00 ngày 23/09/2026",
+      "note": "",
+      "audioTask": "5-29, 5-31, 5-33",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b5-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 5", "url": "https://forms.gle/fY7wvL6oo7ipMc2u5" }
+      ]
+    },
+    {
+      "id": "q1-b6",
+      "book": "Q1",
+      "lesson": "Bài 6",
+      "deadline": "24h00 ngày 27/09/2026",
+      "note": "",
+      "audioTask": "6-1, 6-3, 6-5",
+      "otherTask": "",
+      "links": []
+    },
+    {
+      "id": "q1-b7",
+      "book": "Q1",
+      "lesson": "Bài 7",
+      "deadline": "24h00 ngày 30/09/2026",
+      "note": "Bài test 7 đã làm ở trên lớp.",
+      "audioTask": "7-1, 7-3, 7-5",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b7-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 7", "url": "https://forms.gle/9gNQmQwkooYCfAtVA" },
+        { "id": "q1-b7-type", "category": "Bài tập đánh máy", "label": "Bài 7", "url": "https://forms.gle/461Ru2Rd1zfeFntbA" }
+      ]
+    },
+    {
+      "id": "q1-b8",
+      "book": "Q1",
+      "lesson": "Bài 8",
+      "deadline": "24h00 ngày 05/10/2026",
+      "note": "",
+      "audioTask": "8-1, 8-3, 8-5",
+      "otherTask": "Bài tập viết, trang 155",
+      "links": [
+        { "id": "q1-b8-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 8", "url": "https://forms.gle/icHsGRpWvLVLTZz18" },
+        { "id": "q1-b8-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 8_BTGT", "url": "https://forms.gle/28wrtX68AL8rkE1M9" },
+        { "id": "q1-b8-type", "category": "Bài tập đánh máy", "label": "Bài 8", "url": "https://forms.gle/cdoKrQUATy4qxduZA" }
+      ]
+    },
+    {
+      "id": "q1-b9",
+      "book": "Q1",
+      "lesson": "Bài 9",
+      "deadline": "24h00 ngày 08/10/2026",
+      "note": "",
+      "audioTask": "9-1, 9-3, 9-5",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b9-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 9", "url": "https://forms.gle/KJJTP1MPHdXfAGZr7" }
+      ]
+    },
+    {
+      "id": "q1-b10",
+      "book": "Q1",
+      "lesson": "Bài 10",
+      "deadline": "24h00 ngày 11/10/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b10-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 10_BTGT", "url": "https://forms.gle/GMCnXpFk55a2rDSQ8" }
+      ]
+    },
+    {
+      "id": "q1-b11",
+      "book": "Q1",
+      "lesson": "Bài 11",
+      "deadline": "24h00 ngày 12/10/2026",
+      "note": "",
+      "audioTask": "11-1, 11-3, 11-5",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b11-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 11_BTGT", "url": "https://giaotrinhhannguulis.pages.dev/" }
+      ]
+    },
+    {
+      "id": "q1-b12",
+      "book": "Q1",
+      "lesson": "Bài 12",
+      "deadline": "24h00 ngày 15/10/2026",
+      "note": "",
+      "audioTask": "12-1, 12-3, 12-5",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b12-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 12", "url": "https://forms.gle/Fz9br91ujutmTPRQ6" }
+      ]
+    },
+    {
+      "id": "q1-b13",
+      "book": "Q1",
+      "lesson": "Bài 13",
+      "deadline": "24h00 ngày 18/10/2026",
+      "note": "",
+      "audioTask": "13-1, 13-3, 13-5",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b13-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 13_BTGT", "url": "https://forms.gle/dCVvtWzFm59TgfhA7" },
+        { "id": "q1-b13-type", "category": "Bài tập đánh máy", "label": "Bài 13", "url": "https://forms.gle/2Smhs9BP3rySFi2t6" }
+      ]
+    },
+    {
+      "id": "q1-b14",
+      "book": "Q1",
+      "lesson": "Bài 14",
+      "deadline": "",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b14-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 14", "url": "https://forms.gle/ctdiG8fNfi5wkEAN8" }
+      ]
+    },
+    {
+      "id": "q1-b15",
+      "book": "Q1",
+      "lesson": "Bài 15",
+      "deadline": "",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b15-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 15_BTGT", "url": "https://claude.ai/artifact/UvwP1WctPsH6qVodq8PoGT" }
+      ]
+    },
+    {
+      "id": "q2-b1",
+      "book": "Q2",
+      "lesson": "Bài 1",
+      "deadline": "24h00 ngày 05/11/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b1-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 1_BTGT", "url": "https://forms.gle/s4wZgsfXfgdG6GfN7" }
+      ]
+    },
+    {
+      "id": "q2-b2",
+      "book": "Q2",
+      "lesson": "Bài 2",
+      "deadline": "24h00 ngày 05/11/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b2-quiz", "category": "Bài kiểm tra nhỏ", "label": "ÔN TẬP BÀI 1+2", "url": "https://forms.gle/2KMWbmHvSXtB2VtR8" },
+        { "id": "q2-b2-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 2_BTGT", "url": "https://forms.gle/dG4HBNR1v3UQPBrE7" }
+      ]
+    },
+    {
+      "id": "q2-b3",
+      "book": "Q2",
+      "lesson": "Bài 3",
+      "deadline": "24h00 ngày 08/11/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b3-quiz", "category": "Bài kiểm tra nhỏ", "label": "ÔN TẬP BÀI 3", "url": "https://forms.gle/pvMXBSGpixMAp5pDA" },
+        { "id": "q2-b3-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 3_BTGT", "url": "https://forms.gle/YiXQamxP2nLMepjV9" }
+      ]
+    },
+    {
+      "id": "q2-b4",
+      "book": "Q2",
+      "lesson": "Bài 4",
+      "deadline": "24h00 ngày 15/11/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b4-quiz", "category": "Bài kiểm tra nhỏ", "label": "ÔN TẬP BÀI 4", "url": "https://forms.gle/vwsuqDU1zE9mGL2X8" },
+        { "id": "q2-b4-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 4_BTGT", "url": "https://forms.gle/o1DEkKYkzypEjbkU8" }
+      ]
+    },
+    {
+      "id": "q2-b5",
+      "book": "Q2",
+      "lesson": "Bài 5",
+      "deadline": "24h00 ngày 15/11/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b5-quiz", "category": "Bài kiểm tra nhỏ", "label": "ÔN TẬP BÀI 5", "url": "https://forms.gle/2EsoAd3zumCC7aDR6" },
+        { "id": "q2-b5-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 5_BTGT", "url": "https://forms.gle/iXFZvDiqgqjtvtwc6" }
+      ]
+    },
+    {
+      "id": "q2-b6",
+      "book": "Q2",
+      "lesson": "Bài 6",
+      "deadline": "24h00 ngày 22/11/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b6-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 6", "url": "https://forms.gle/KAv8jtzXRYwyaF6a9" },
+        { "id": "q2-b6-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 6_BTGT", "url": "https://forms.gle/cmbXzKKQLZZmN3ay7" }
+      ]
+    },
+    {
+      "id": "q2-b7",
+      "book": "Q2",
+      "lesson": "Bài 7",
+      "deadline": "24h00 ngày 24/11/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b7-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 7", "url": "https://forms.gle/Aq2hJsntJCiaHzmdA" },
+        { "id": "q2-b7-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 7_BTGT", "url": "https://forms.gle/T7VJty6YU1kNsemX6" }
+      ]
+    },
+    {
+      "id": "q2-b8",
+      "book": "Q2",
+      "lesson": "Bài 8",
+      "deadline": "24h00 ngày 30/11/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b8-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 8", "url": "https://forms.gle/Aei79gaPfBaQ3Gnj8" },
+        { "id": "q2-b8-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 8_BTGT", "url": "https://forms.gle/X716AFjTd9np7Tad6" },
+        { "id": "q2-b8-gram", "category": "Ôn tập ngữ pháp", "label": "Câu so sánh", "url": "https://forms.gle/L7im7TmVx6Btc7rH8" }
+      ]
+    },
+    {
+      "id": "q2-b9",
+      "book": "Q2",
+      "lesson": "Bài 9",
+      "deadline": "24h00 ngày 06/12/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b9-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 9", "url": "https://forms.gle/nRL38DA5LQdg4fbB8" },
+        { "id": "q2-b9-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 9_BTGT", "url": "https://forms.gle/4dfx1hqEcZVHwrzb9" }
+      ]
+    },
+    {
+      "id": "q2-b10",
+      "book": "Q2",
+      "lesson": "Bài 10",
+      "deadline": "24h00 ngày 07/12/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b10-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 10", "url": "https://forms.gle/t3awxdDwECMtdQ7D6" },
+        { "id": "q2-b10-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 10_BTGT", "url": "https://forms.gle/q1TEdNo2orN4HYWF6" }
+      ]
+    },
+    {
+      "id": "q2-b11",
+      "book": "Q2",
+      "lesson": "Bài 11",
+      "deadline": "24h00 ngày 07/12/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b11-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 11", "url": "https://forms.gle/Tzxvqbkj3w8fDTLF7" },
+        { "id": "q2-b11-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 11_BTGT", "url": "https://forms.gle/b8ywk3B3iac2zWQT6" }
+      ]
+    },
+    {
+      "id": "q2-b12",
+      "book": "Q2",
+      "lesson": "Bài 12",
+      "deadline": "24h00 ngày 13/12/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b12-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 12", "url": "https://forms.gle/9SRcBmECJ6EnadTL8" },
+        { "id": "q2-b12-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 12_BTGT", "url": "https://forms.gle/BkSytfuRjCg36eAp7" }
+      ]
+    },
+    {
+      "id": "q2-b13",
+      "book": "Q2",
+      "lesson": "Bài 13",
+      "deadline": "24h00 ngày 13/12/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b13-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 13", "url": "https://forms.gle/8P9TM8icqnfXiAJn9" },
+        { "id": "q2-b13-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 13_BTGT", "url": "https://forms.gle/BfbAfWdpKpjqtbwu9" }
+      ]
+    },
+    {
+      "id": "q2-b14",
+      "book": "Q2",
+      "lesson": "Bài 14",
+      "deadline": "24h00 ngày 20/12/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "Bài 14_BTGT (chưa gắn link)",
+      "links": [
+        { "id": "q2-b14-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 14", "url": "https://forms.gle/jYA3tALZpiAiNtFbA" }
+      ]
+    },
+    {
+      "id": "q2-b15",
+      "book": "Q2",
+      "lesson": "Bài 15",
+      "deadline": "24h00 ngày 20/12/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "Bài 15_BTGT (chưa gắn link)",
+      "links": [
+        { "id": "q2-b15-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 15", "url": "https://forms.gle/79yws79Aj4WTsbZ16" }
+      ]
+    }
+  ]
+}

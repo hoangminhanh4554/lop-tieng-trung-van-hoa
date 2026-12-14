@@ -22,9 +22,7 @@
       })
       .join("");
 
-    var coreTeam = members.filter(function (m) {
-      return m.role === "Giảng viên" || m.role === "Ban cán sự";
-    });
+    var coreTeam = members.slice(0, 6);
 
     var teamHtml = coreTeam
       .map(function (m) {
@@ -40,10 +38,9 @@
           '      <div class="member-name-zh">' + B.renderBilingualMeta(m.nameZh, m.pinyin) + "</div>" +
           "    </div>" +
           "  </div>" +
-          '  <p style="margin:0; font-size:0.88rem; color:var(--ink-secondary);">' + B.escapeHtml(m.bio) + "</p>" +
           '  <div class="member-tags">' +
-          '    <span class="badge badge-cinnabar">' + B.escapeHtml(m.role) + "</span>" +
-          '    <span class="badge badge-gold">' + B.escapeHtml(m.group) + "</span>" +
+          '    <span class="badge badge-jade">' + B.escapeHtml(m.hskLevel || "Thành viên") + "</span>" +
+          (m.hometown ? '<span class="badge badge-gold">' + B.escapeHtml(m.hometown) + "</span>" : "") +
           "  </div>" +
           "</button>"
         );
@@ -98,8 +95,8 @@
       "</tbody></table></div>" +
       "  </section>" +
       '  <section class="section-block">' +
-      '    <div class="section-head"><div><h2 class="section-title">Đội Ngũ Giảng Viên &amp; Ban Cán Sự <span class="zh-display">师资与班委</span></h2><p class="section-desc">Những người đồng hành và giữ nhịp học tập cho cả lớp.</p></div></div>' +
-      '    <div class="grid-2">' + teamHtml + "</div>" +
+      '    <div class="section-head"><div><h2 class="section-title">Thành viên Lớp 26C5 (' + members.length + ' bạn) <span class="zh-display">班级同学</span></h2><p class="section-desc">Một số thành viên tiêu biểu trong danh sách lớp — bấm xem toàn bộ 29 thành viên.</p></div><a href="#members" class="btn btn-secondary btn-sm" data-cursor="Danh bạ">Xem tất cả 29 thành viên →</a></div>' +
+      '    <div class="grid-3">' + teamHtml + "</div>" +
       "  </section>" +
       '  <section class="section-block">' +
       '    <div class="section-head"><div><h2 class="section-title">Hành Trình Học Kỳ <span class="zh-display">学期大事记</span></h2><p class="section-desc">Các dấu mốc học tập và sự kiện văn hóa nổi bật.</p></div></div>' +

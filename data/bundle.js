@@ -2,12 +2,12 @@
 window.CHINESE_CLASS_DATA = {
   classInfo: {
   "className": {
-    "vi": "Lớp Ngôn ngữ & Văn hóa Trung Quốc",
-    "zh": "汉语与中国文化班",
-    "pinyin": "Hànyǔ yǔ Zhōngguó Wénhuà Bān"
+    "vi": "Lớp 26C5 · Ngôn ngữ & Văn hóa Trung Quốc",
+    "zh": "26C5 汉语与中国文化班",
+    "pinyin": "26C5 Hànyǔ yǔ Zhōngguó Wénhuà Bān"
   },
-  "tagline": "Không gian kết nối học tập tiếng Trung, khám phá di sản văn hóa Á Đông và lưu giữ hành trình trưởng thành của tập thể lớp.",
-  "semester": "Niên khóa 2026 – 2027",
+  "tagline": "Cổng thông tin tập thể lớp 26C5 (QH2026F126C5): thư mục tài liệu, danh sách 29 thành viên, bài tập link Google Form, thông báo bài tập và từ điển tiếng Trung.",
+  "semester": "Khóa QH2026 · Lớp 26C5",
   "scheduleNotice": {
     "status": "Chờ cập nhật chính thức",
     "updatedAt": "13/12/2026",
@@ -415,156 +415,35 @@ window.CHINESE_CLASS_DATA = {
   }
 ],
   members: [
-  {
-    "id": "mem-01",
-    "nameVi": "Nguyễn Minh Anh",
-    "nameZh": "阮明英",
-    "pinyin": "Ruǎn Míngyīng",
-    "role": "Giảng viên",
-    "group": "Ban Giảng Huấn",
-    "hskLevel": "HSK 6",
-    "motto": "学无止境，教亦长进。",
-    "mottoVi": "Học không có điểm dừng, dạy cũng là lúc mình tiến bộ.",
-    "interests": ["Thư pháp Khải thư", "Văn học Đường Tống", "Ngữ âm học"],
-    "bio": "Giảng viên phụ trách học phần Ngữ âm Pinyin, Chữ Hán và Văn hóa Trung Hoa đại cương. Luôn khuyến khích học viên hiểu câu chuyện phía sau từng nét chữ.",
-    "contributions": ["Cẩm nang Ghép âm Pinyin", "150 Từ vựng cốt lõi HSK 1"],
-    "avatarColor": "#b91c1c"
-  },
-  {
-    "id": "mem-02",
-    "nameVi": "Trần Gia Huy",
-    "nameZh": "陈家辉",
-    "pinyin": "Chén Jiāhuī",
-    "role": "Giảng viên",
-    "group": "Ban Giảng Huấn",
-    "hskLevel": "HSK 6",
-    "motto": "知之者不如好之者，好之者不如乐之者。",
-    "mottoVi": "Người biết không bằng người thích, người thích không bằng người lấy việc học làm niềm vui.",
-    "interests": ["Ngữ pháp ứng dụng", "Lịch sử Trung Hoa", "Cờ vây"],
-    "bio": "Phụ trách môn Ngữ pháp HSK và rèn kỹ năng đọc viết. Có nhiều phương pháp trực quan giúp ghi nhớ bộ thủ và cấu trúc câu khó.",
-    "contributions": ["40 Cấu trúc ngữ pháp HSK 2", "50 Bộ thủ thông dụng nhất"],
-    "avatarColor": "#1b6550"
-  },
-  {
-    "id": "mem-03",
-    "nameVi": "Lê Thảo Vy",
-    "nameZh": "黎草薇",
-    "pinyin": "Lí Cǎowēi",
-    "role": "Ban cán sự",
-    "group": "Tổ 1 · Thanh Điệu",
-    "hskLevel": "HSK 4",
-    "motto": "滴水穿石，非一日之功。",
-    "mottoVi": "Nước chảy đá mòn, không phải công sức một ngày.",
-    "interests": ["Nhạc Hoa ngữ", "Dịch thuật", "Phim cổ trang"],
-    "bio": "Lớp trưởng năng nổ, phụ trách tổng hợp thông báo, kết nối các tổ học tập và điều phối hoạt động luyện nghe cuối tuần.",
-    "contributions": ["Bộ 5 đề thi thử HSK 3", "Bộ công cụ học tiếng Trung"],
-    "avatarColor": "#9a3412"
-  },
-  {
-    "id": "mem-04",
-    "nameVi": "Phạm Đức Minh",
-    "nameZh": "范德明",
-    "pinyin": "Fàn Démíng",
-    "role": "Ban cán sự",
-    "group": "Tổ 2 · Bút Thuận",
-    "hskLevel": "HSK 3",
-    "motto": "敏而好学，不耻下问。",
-    "mottoVi": "Nhanh nhẹn ham học, không ngại hỏi điều chưa biết.",
-    "interests": ["Thiết kế ấn triện", "Chữ Hán phồn thể", "Nhiếp ảnh"],
-    "bio": "Lớp phó học tập & Phụ trách kỹ thuật kho tài liệu số của lớp. Hỗ trợ các bạn mới làm quen với bộ gõ tiếng Trung và giấy ô mễ.",
-    "contributions": ["Mẫu giấy tập viết ô Mễ A4", "Nội quy lớp học"],
-    "avatarColor": "#2d4c73"
-  },
-  {
-    "id": "mem-05",
-    "nameVi": "Vũ Ngọc Linh",
-    "nameZh": "武玉玲",
-    "pinyin": "Wǔ Yùlíng",
-    "role": "Thành viên",
-    "group": "Tổ 1 · Thanh Điệu",
-    "hskLevel": "HSK 3",
-    "motto": "有志者事竟成。",
-    "mottoVi": "Người có chí ắt làm nên chuyện.",
-    "interests": ["Lễ hội truyền thống", "Cắt giấy dân gian", "Du lịch Vân Nam"],
-    "bio": "Tổ trưởng Tổ 1, yêu thích nghiên cứu phong tục Tết Nguyên Đán, Trung Thu và tích cực tổ chức trò chơi đố chữ cho lớp.",
-    "contributions": ["Slide Tứ đại lễ hội truyền thống"],
-    "avatarColor": "#7c2d12"
-  },
-  {
-    "id": "mem-06",
-    "nameVi": "Nguyễn Hoàng Bảo",
-    "nameZh": "阮皇宝",
-    "pinyin": "Ruǎn Huángbǎo",
-    "role": "Thành viên",
-    "group": "Tổ 2 · Bút Thuận",
-    "hskLevel": "HSK 2",
-    "motto": "心静自然凉，笔稳字自端。",
-    "mottoVi": "Tâm tĩnh tự nhiên mát, bút vững chữ tự ngay ngắn.",
-    "interests": ["Thư pháp bút lông", "Tranh thủy mặc", "Sưu tầm bút"],
-    "bio": "Tổ trưởng Tổ 2 và là người hướng dẫn góc viết thư pháp mỗi chiều thứ Bảy.",
-    "contributions": ["Nhập môn Văn phòng Tứ bảo"],
-    "avatarColor": "#3f4e37"
-  },
-  {
-    "id": "mem-07",
-    "nameVi": "Trần Khánh Huyền",
-    "nameZh": "陈庆玄",
-    "pinyin": "Chén Qìngxuán",
-    "role": "Thành viên",
-    "group": "Tổ 3 · Trà Đạo",
-    "hskLevel": "HSK 3",
-    "motto": "静坐常思己过，闲谈莫论人非。",
-    "mottoVi": "Ngồi tĩnh thường xét lỗi mình, chuyện trò chớ bàn điều dở của người.",
-    "interests": ["Trà đạo Công Phu", "Nhạc cổ tranh", "Thơ Lý Bạch"],
-    "bio": "Đam mê văn hóa trà Trung Hoa và thường chuẩn bị trà Long Tỉnh, Thiết Quan Âm cho các buổi sinh hoạt ngoại khóa.",
-    "contributions": ["Lục đại trà loại科普"],
-    "avatarColor": "#6b4c24"
-  },
-  {
-    "id": "mem-08",
-    "nameVi": "Đặng Quốc Khánh",
-    "nameZh": "邓国庆",
-    "pinyin": "Dèng Guóqìng",
-    "role": "Thành viên",
-    "group": "Tổ 3 · Trà Đạo",
-    "hskLevel": "HSK 2",
-    "motto": "民以食为天。",
-    "mottoVi": "Dân lấy cái ăn làm đầu.",
-    "interests": ["Ẩm thực Tứ Xuyên", "Điểm tâm Quảng Đông", "Vlog tiếng Trung"],
-    "bio": "Thành viên vui tính của Tổ 3, chuyên sưu tầm từ vựng gọi món và review quán ăn chuẩn vị Trung Hoa.",
-    "contributions": ["Bản đồ 8 trường phái ẩm thực"],
-    "avatarColor": "#a16207"
-  },
-  {
-    "id": "mem-09",
-    "nameVi": "Hoàng Gia Hân",
-    "nameZh": "黄嘉欣",
-    "pinyin": "Huáng Jiāxīn",
-    "role": "Thành viên",
-    "group": "Tổ 4 · Cổ Thi",
-    "hskLevel": "HSK 4",
-    "motto": "海上生明月，天涯共此时。",
-    "mottoVi": "Trên biển trăng sáng mọc, chân trời cùng chung khoảnh khắc này.",
-    "interests": ["Đọc thơ Đường", "Lồng tiếng phim", "Podcast Hoa ngữ"],
-    "bio": "Thường phụ trách phần đọc mẫu bài khóa và dẫn chương trình song ngữ trong các sự kiện của lớp.",
-    "contributions": ["Podcast luyện nghe HSK 2–3"],
-    "avatarColor": "#881337"
-  },
-  {
-    "id": "mem-10",
-    "nameVi": "Bùi Tuấn Kiệt",
-    "nameZh": "裴俊杰",
-    "pinyin": "Péi Jùnjié",
-    "role": "Thành viên",
-    "group": "Tổ 4 · Cổ Thi",
-    "hskLevel": "HSK 1",
-    "motto": "不怕慢，只怕站。",
-    "mottoVi": "Không sợ đi chậm, chỉ sợ đứng yên.",
-    "interests": ["Võ thuật Thái Cực", "Thành ngữ Tam Quốc", "Flashcard Anki"],
-    "bio": "Học viên mới gia nhập học kỳ này, đặt mục tiêu đạt HSK 3 trong 6 tháng tới bằng bộ thẻ flashcard tự tạo.",
-    "contributions": ["Bộ Flashcard 150 từ HSK 1"],
-    "avatarColor": "#1e3a5f"
-  }
+  { "id": "sv-26041340", "stt": 1, "studentId": "26041340", "nameVi": "Nguyễn Thị Kim Anh", "nameZh": "阮氏金英", "pinyin": "Ruǎn Shì Jīnyīng", "role": "Thành viên", "gender": "Nữ", "hometown": "Hưng Yên", "hskLevel": "Chưa học bao giờ", "avatarColor": "#b91c1c" },
+  { "id": "sv-26041350", "stt": 2, "studentId": "26041350", "nameVi": "Trần Lâm Ngọc Anh", "nameZh": "陈林玉英", "pinyin": "Chén Lín Yùyīng", "role": "Thành viên", "gender": "Nữ", "hometown": "Hải Phòng", "hskLevel": "Chưa học bao giờ", "avatarColor": "#9a3412" },
+  { "id": "sv-26041363", "stt": 3, "studentId": "26041363", "nameVi": "Hoàng Gia Bảo", "nameZh": "黄家宝", "pinyin": "Huáng Jiābǎo", "role": "Thành viên", "gender": "Nam", "hometown": "Thanh Hóa", "hskLevel": "Chưa học bao giờ", "avatarColor": "#1b6550" },
+  { "id": "sv-26041366", "stt": 4, "studentId": "26041366", "nameVi": "Nguyễn Ngọc Bích", "nameZh": "阮玉碧", "pinyin": "Ruǎn Yùbì", "role": "Thành viên", "gender": "Nữ", "hometown": "Phú Thọ", "hskLevel": "Đã học qua Pinyin", "avatarColor": "#2d4c73" },
+  { "id": "sv-26041376", "stt": 5, "studentId": "26041376", "nameVi": "Nguyễn Thị Tú Châu", "nameZh": "阮氏琇珠", "pinyin": "Ruǎn Shì Xiùzhū", "role": "Thành viên", "gender": "Nữ", "hometown": "Hưng Yên", "hskLevel": "Đã học qua HSK 1", "avatarColor": "#7c2d12" },
+  { "id": "sv-26041384", "stt": 6, "studentId": "26041384", "nameVi": "Nguyễn Mai Chi", "nameZh": "阮梅芝", "pinyin": "Ruǎn Méizhī", "role": "Thành viên", "gender": "Nữ", "hometown": "Hưng Yên", "hskLevel": "Đã học qua Pinyin", "avatarColor": "#881337" },
+  { "id": "sv-26041392", "stt": 7, "studentId": "26041392", "nameVi": "Đỗ Thị Thùy Dung", "nameZh": "杜氏垂蓉", "pinyin": "Dù Shì Chuíróng", "role": "Thành viên", "gender": "Nữ", "hometown": "Hải Phòng", "hskLevel": "Chưa học bao giờ", "avatarColor": "#6b4c24" },
+  { "id": "sv-26041408", "stt": 8, "studentId": "26041408", "nameVi": "Vũ Hương Giang", "nameZh": "武香江", "pinyin": "Wǔ Xiāngjiāng", "role": "Thành viên", "gender": "Nữ", "hometown": "Hà Nội", "hskLevel": "Đã học qua Pinyin", "avatarColor": "#3f4e37" },
+  { "id": "sv-26041418", "stt": 9, "studentId": "26041418", "nameVi": "Vũ Ngọc Hà", "nameZh": "武玉河", "pinyin": "Wǔ Yùhé", "role": "Thành viên", "gender": "Nữ", "hometown": "Ninh Bình", "hskLevel": "Chưa học bao giờ", "avatarColor": "#1e3a5f" },
+  { "id": "sv-26041432", "stt": 10, "studentId": "26041432", "nameVi": "Nguyễn Diệu Hoa", "nameZh": "阮妙花", "pinyin": "Ruǎn Miàohuā", "role": "Thành viên", "gender": "Nữ", "hometown": "Tuyên Quang", "hskLevel": "Chưa học bao giờ", "avatarColor": "#a16207" },
+  { "id": "sv-26041444", "stt": 11, "studentId": "26041444", "nameVi": "Cao Thanh Hương", "nameZh": "高清香", "pinyin": "Gāo Qīngxiāng", "role": "Thành viên", "gender": "Nữ", "hometown": "Hưng Yên", "hskLevel": "Chưa học bao giờ", "avatarColor": "#b91c1c" },
+  { "id": "sv-26041453", "stt": 12, "studentId": "26041453", "nameVi": "Phạm Minh Khiêm", "nameZh": "范明谦", "pinyin": "Fàn Míngqiān", "role": "Thành viên", "gender": "Nam", "hometown": "Hải Phòng", "hskLevel": "Chưa học bao giờ", "avatarColor": "#1b6550" },
+  { "id": "sv-26041458", "stt": 13, "studentId": "26041458", "nameVi": "Phạm Chi Lan", "nameZh": "范芝兰", "pinyin": "Fàn Zhīlán", "role": "Thành viên", "gender": "Nữ", "hometown": "Hà Nội", "hskLevel": "Chưa học bao giờ", "avatarColor": "#2d4c73" },
+  { "id": "sv-26041468", "stt": 14, "studentId": "26041468", "nameVi": "Hoàng Phương Linh", "nameZh": "黄芳玲", "pinyin": "Huáng Fānglíng", "role": "Thành viên", "gender": "Nữ", "hometown": "Phú Thọ", "hskLevel": "Chưa học bao giờ", "avatarColor": "#9a3412" },
+  { "id": "sv-26041481", "stt": 15, "studentId": "26041481", "nameVi": "Nguyễn Phương Linh", "nameZh": "阮芳铃", "pinyin": "Ruǎn Fānglíng", "role": "Thành viên", "gender": "Nữ", "hometown": "Ninh Bình", "hskLevel": "Chưa học bao giờ", "avatarColor": "#7c2d12" },
+  { "id": "sv-26041512", "stt": 16, "studentId": "26041512", "nameVi": "Lê Đỗ Linh Nga", "nameZh": "黎杜灵娥", "pinyin": "Lí Dù Líng'é", "role": "Thành viên", "gender": "Nữ", "hometown": "Thanh Hóa", "hskLevel": "Đã học qua HSK 1", "avatarColor": "#881337" },
+  { "id": "sv-26041522", "stt": 17, "studentId": "26041522", "nameVi": "Lê Bảo Ngọc", "nameZh": "黎宝玉", "pinyin": "Lí Bǎoyù", "role": "Thành viên", "gender": "Nữ", "hometown": "Lào Cai", "hskLevel": "Chưa học bao giờ", "avatarColor": "#6b4c24" },
+  { "id": "sv-26041531", "stt": 18, "studentId": "26041531", "nameVi": "Phạm Thị Kim Nguyên", "nameZh": "范氏金源", "pinyin": "Fàn Shì Jīnyuán", "role": "Thành viên", "gender": "Nữ", "hometown": "Hà Nội", "hskLevel": "Chưa học bao giờ", "avatarColor": "#3f4e37" },
+  { "id": "sv-26041549", "stt": 19, "studentId": "26041549", "nameVi": "Cao Thị Mai Phương", "nameZh": "高氏梅芳", "pinyin": "Gāo Shì Méifāng", "role": "Thành viên", "gender": "Nữ", "hometown": "Phú Thọ", "hskLevel": "Chưa học bao giờ", "avatarColor": "#1e3a5f" },
+  { "id": "sv-26041559", "stt": 20, "studentId": "26041559", "nameVi": "Nguyễn Thị Thu Phương", "nameZh": "阮氏秋芳", "pinyin": "Ruǎn Shì Qiūfāng", "role": "Thành viên", "gender": "Nữ", "hometown": "Hà Nội", "hskLevel": "Chưa học bao giờ", "avatarColor": "#a16207" },
+  { "id": "sv-26041582", "stt": 21, "studentId": "26041582", "nameVi": "Triệu Thị Thảo", "nameZh": "赵氏草", "pinyin": "Zhào Shì Cǎo", "role": "Thành viên", "gender": "Nữ", "hometown": "Lạng Sơn", "hskLevel": "HSK 4", "avatarColor": "#b91c1c" },
+  { "id": "sv-26041590", "stt": 22, "studentId": "26041590", "nameVi": "Nguyễn Thị Thùy", "nameZh": "阮氏垂", "pinyin": "Ruǎn Shì Chuí", "role": "Thành viên", "gender": "Nữ", "hometown": "Phú Thọ", "hskLevel": "Chưa học bao giờ", "avatarColor": "#1b6550" },
+  { "id": "sv-26041612", "stt": 23, "studentId": "26041612", "nameVi": "Nguyễn Kiều Trang", "nameZh": "阮娇妆", "pinyin": "Ruǎn Jiāozhuāng", "role": "Thành viên", "gender": "Nữ", "hometown": "Ninh Bình", "hskLevel": "Đã học qua HSK 2", "avatarColor": "#2d4c73" },
+  { "id": "sv-26041623", "stt": 24, "studentId": "26041623", "nameVi": "Vũ Huyền Trang", "nameZh": "武玄妆", "pinyin": "Wǔ Xuánzhuāng", "role": "Thành viên", "gender": "Nữ", "hometown": "Lào Cai", "hskLevel": "Chưa học bao giờ", "avatarColor": "#9a3412" },
+  { "id": "sv-26041630", "stt": 25, "studentId": "26041630", "nameVi": "Nguyễn Lan Phương Uyên", "nameZh": "阮兰芳渊", "pinyin": "Ruǎn Lán Fāngyuān", "role": "Thành viên", "gender": "Nữ", "hometown": "Hà Nội", "hskLevel": "Chưa học bao giờ", "avatarColor": "#7c2d12" },
+  { "id": "sv-26041323", "stt": 26, "studentId": "26041323", "nameVi": "Đoàn Thị Quỳnh Anh", "nameZh": "段氏琼英", "pinyin": "Duàn Shì Qióngyīng", "role": "Thành viên", "gender": "Nữ", "hometown": "Hải Phòng", "hskLevel": "Chưa học bao giờ", "avatarColor": "#881337" },
+  { "id": "sv-26041325", "stt": "27", "studentId": "26041325", "nameVi": "Hoàng Minh Anh", "nameZh": "黄明英", "pinyin": "Huáng Míngyīng", "role": "Thành viên", "gender": "Nam", "hometown": "Lạng Sơn", "hskLevel": "HSK 4", "avatarColor": "#1b6550" },
+  { "id": "sv-26041362", "stt": 28, "studentId": "26041362", "nameVi": "Quách Ngọc Ánh", "nameZh": "郭玉映", "pinyin": "Guō Yùyìng", "role": "Thành viên", "gender": "Nữ", "hometown": "Lào Cai", "hskLevel": "Chưa học bao giờ", "avatarColor": "#6b4c24" },
+  { "id": "sv-26041375", "stt": 29, "studentId": "26041375", "nameVi": "Lê Trần Diệu Châu", "nameZh": "黎陈妙珠", "pinyin": "Lí Chén Miàozhū", "role": "Thành viên", "gender": "Nữ", "hometown": "Thanh Hóa", "hskLevel": "Chưa học bao giờ", "avatarColor": "#3f4e37" }
 ],
   homework: [
   {
@@ -651,5 +530,407 @@ window.CHINESE_CLASS_DATA = {
     "submissionNote": "Thuyết trình trực tiếp tại buổi sinh hoạt Thứ Bảy.",
     "resourceUrl": "#folders/root-culture"
   }
-]
+],
+  formLinks: {
+  "sharedLinks": [
+    {
+      "id": "shared-onedrive",
+      "title": "Nộp bài thu âm, bài viết & file nghe",
+      "description": "Thư mục OneDrive dùng để tải lên bài thu âm, bài tập viết tay và lấy file nghe đánh máy lại.",
+      "badge": "OneDrive",
+      "url": "https://1drv.ms/f/c/7a42e8c843163a61/IgBKz9_pyG17SKLCVK87ZWvtAUwJyKLwNXJdgRmzdtqzFGo?e=orgaQt"
+    },
+    {
+      "id": "shared-ta-feedback",
+      "title": "Nhận xét bài ghi âm của trợ giảng",
+      "description": "Bảng theo dõi góp ý phát âm và lỗi sai cho bài thu âm của lớp.",
+      "badge": "Google Sheets",
+      "url": "https://docs.google.com/spreadsheets/d/1uqjS_6nCqLwPJO6GqPK4LsYlLwMZRi57/edit?usp=drivesdk&ouid=106175136739576100959&rtpof=true&sd=true"
+    },
+    {
+      "id": "shared-q1-review",
+      "title": "Kho ôn tập Quyển 1",
+      "description": "Thư mục Google Drive tổng hợp tài liệu ôn tập cho Giáo trình Hán ngữ Quyển 1.",
+      "badge": "Google Drive",
+      "url": "https://drive.google.com/drive/folders/1Yjb-Z1uXu-2PlR2IUv65vNscyYK3wNif?usp=sharing"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "q1-b1",
+      "book": "Q1",
+      "lesson": "Bài 1",
+      "deadline": "24h00 ngày 13/09/2026",
+      "note": "Thu âm của bài 1 và bài 2 thu âm thành 1 file duy nhất.",
+      "audioTask": "1-13",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b1-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 1", "url": "https://forms.gle/vTPf6AwXjXPuCt958" }
+      ]
+    },
+    {
+      "id": "q1-b2",
+      "book": "Q1",
+      "lesson": "Bài 2",
+      "deadline": "24h00 ngày 13/09/2026",
+      "note": "",
+      "audioTask": "2-16, 2-17",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b2-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 2", "url": "https://forms.gle/mAiKLghGfYqfj5dr5" }
+      ]
+    },
+    {
+      "id": "q1-b3",
+      "book": "Q1",
+      "lesson": "Bài 3",
+      "deadline": "24h00 ngày 23/09/2026",
+      "note": "",
+      "audioTask": "3-1, 3-2, 3-3",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b3-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 3", "url": "https://forms.gle/iHrmYNp3R8E6duoy9" }
+      ]
+    },
+    {
+      "id": "q1-b4",
+      "book": "Q1",
+      "lesson": "Bài 4",
+      "deadline": "24h00 ngày 23/09/2026",
+      "note": "Bài test 4 đã làm ở trên lớp.",
+      "audioTask": "4-1, 4-2, 4-3, 4-4",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b4-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 4", "url": "https://forms.gle/SDrV9zY1PK5j5UsTA" }
+      ]
+    },
+    {
+      "id": "q1-b5",
+      "book": "Q1",
+      "lesson": "Bài 5",
+      "deadline": "24h00 ngày 23/09/2026",
+      "note": "",
+      "audioTask": "5-29, 5-31, 5-33",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b5-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 5", "url": "https://forms.gle/fY7wvL6oo7ipMc2u5" }
+      ]
+    },
+    {
+      "id": "q1-b6",
+      "book": "Q1",
+      "lesson": "Bài 6",
+      "deadline": "24h00 ngày 27/09/2026",
+      "note": "",
+      "audioTask": "6-1, 6-3, 6-5",
+      "otherTask": "",
+      "links": []
+    },
+    {
+      "id": "q1-b7",
+      "book": "Q1",
+      "lesson": "Bài 7",
+      "deadline": "24h00 ngày 30/09/2026",
+      "note": "Bài test 7 đã làm ở trên lớp.",
+      "audioTask": "7-1, 7-3, 7-5",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b7-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 7", "url": "https://forms.gle/9gNQmQwkooYCfAtVA" },
+        { "id": "q1-b7-type", "category": "Bài tập đánh máy", "label": "Bài 7", "url": "https://forms.gle/461Ru2Rd1zfeFntbA" }
+      ]
+    },
+    {
+      "id": "q1-b8",
+      "book": "Q1",
+      "lesson": "Bài 8",
+      "deadline": "24h00 ngày 05/10/2026",
+      "note": "",
+      "audioTask": "8-1, 8-3, 8-5",
+      "otherTask": "Bài tập viết, trang 155",
+      "links": [
+        { "id": "q1-b8-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 8", "url": "https://forms.gle/icHsGRpWvLVLTZz18" },
+        { "id": "q1-b8-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 8_BTGT", "url": "https://forms.gle/28wrtX68AL8rkE1M9" },
+        { "id": "q1-b8-type", "category": "Bài tập đánh máy", "label": "Bài 8", "url": "https://forms.gle/cdoKrQUATy4qxduZA" }
+      ]
+    },
+    {
+      "id": "q1-b9",
+      "book": "Q1",
+      "lesson": "Bài 9",
+      "deadline": "24h00 ngày 08/10/2026",
+      "note": "",
+      "audioTask": "9-1, 9-3, 9-5",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b9-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 9", "url": "https://forms.gle/KJJTP1MPHdXfAGZr7" }
+      ]
+    },
+    {
+      "id": "q1-b10",
+      "book": "Q1",
+      "lesson": "Bài 10",
+      "deadline": "24h00 ngày 11/10/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b10-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 10_BTGT", "url": "https://forms.gle/GMCnXpFk55a2rDSQ8" }
+      ]
+    },
+    {
+      "id": "q1-b11",
+      "book": "Q1",
+      "lesson": "Bài 11",
+      "deadline": "24h00 ngày 12/10/2026",
+      "note": "",
+      "audioTask": "11-1, 11-3, 11-5",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b11-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 11_BTGT", "url": "https://giaotrinhhannguulis.pages.dev/" }
+      ]
+    },
+    {
+      "id": "q1-b12",
+      "book": "Q1",
+      "lesson": "Bài 12",
+      "deadline": "24h00 ngày 15/10/2026",
+      "note": "",
+      "audioTask": "12-1, 12-3, 12-5",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b12-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 12", "url": "https://forms.gle/Fz9br91ujutmTPRQ6" }
+      ]
+    },
+    {
+      "id": "q1-b13",
+      "book": "Q1",
+      "lesson": "Bài 13",
+      "deadline": "24h00 ngày 18/10/2026",
+      "note": "",
+      "audioTask": "13-1, 13-3, 13-5",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b13-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 13_BTGT", "url": "https://forms.gle/dCVvtWzFm59TgfhA7" },
+        { "id": "q1-b13-type", "category": "Bài tập đánh máy", "label": "Bài 13", "url": "https://forms.gle/2Smhs9BP3rySFi2t6" }
+      ]
+    },
+    {
+      "id": "q1-b14",
+      "book": "Q1",
+      "lesson": "Bài 14",
+      "deadline": "",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b14-quiz", "category": "Bài kiểm tra nhỏ", "label": "Bài 14", "url": "https://forms.gle/ctdiG8fNfi5wkEAN8" }
+      ]
+    },
+    {
+      "id": "q1-b15",
+      "book": "Q1",
+      "lesson": "Bài 15",
+      "deadline": "",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q1-b15-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 15_BTGT", "url": "https://claude.ai/artifact/UvwP1WctPsH6qVodq8PoGT" }
+      ]
+    },
+    {
+      "id": "q2-b1",
+      "book": "Q2",
+      "lesson": "Bài 1",
+      "deadline": "24h00 ngày 05/11/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b1-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 1_BTGT", "url": "https://forms.gle/s4wZgsfXfgdG6GfN7" }
+      ]
+    },
+    {
+      "id": "q2-b2",
+      "book": "Q2",
+      "lesson": "Bài 2",
+      "deadline": "24h00 ngày 05/11/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b2-quiz", "category": "Bài kiểm tra nhỏ", "label": "ÔN TẬP BÀI 1+2", "url": "https://forms.gle/2KMWbmHvSXtB2VtR8" },
+        { "id": "q2-b2-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 2_BTGT", "url": "https://forms.gle/dG4HBNR1v3UQPBrE7" }
+      ]
+    },
+    {
+      "id": "q2-b3",
+      "book": "Q2",
+      "lesson": "Bài 3",
+      "deadline": "24h00 ngày 08/11/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b3-quiz", "category": "Bài kiểm tra nhỏ", "label": "ÔN TẬP BÀI 3", "url": "https://forms.gle/pvMXBSGpixMAp5pDA" },
+        { "id": "q2-b3-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 3_BTGT", "url": "https://forms.gle/YiXQamxP2nLMepjV9" }
+      ]
+    },
+    {
+      "id": "q2-b4",
+      "book": "Q2",
+      "lesson": "Bài 4",
+      "deadline": "24h00 ngày 15/11/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b4-quiz", "category": "Bài kiểm tra nhỏ", "label": "ÔN TẬP BÀI 4", "url": "https://forms.gle/vwsuqDU1zE9mGL2X8" },
+        { "id": "q2-b4-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 4_BTGT", "url": "https://forms.gle/o1DEkKYkzypEjbkU8" }
+      ]
+    },
+    {
+      "id": "q2-b5",
+      "book": "Q2",
+      "lesson": "Bài 5",
+      "deadline": "24h00 ngày 15/11/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b5-quiz", "category": "Bài kiểm tra nhỏ", "label": "ÔN TẬP BÀI 5", "url": "https://forms.gle/2EsoAd3zumCC7aDR6" },
+        { "id": "q2-b5-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 5_BTGT", "url": "https://forms.gle/iXFZvDiqgqjtvtwc6" }
+      ]
+    },
+    {
+      "id": "q2-b6",
+      "book": "Q2",
+      "lesson": "Bài 6",
+      "deadline": "24h00 ngày 22/11/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b6-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 6", "url": "https://forms.gle/KAv8jtzXRYwyaF6a9" },
+        { "id": "q2-b6-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 6_BTGT", "url": "https://forms.gle/cmbXzKKQLZZmN3ay7" }
+      ]
+    },
+    {
+      "id": "q2-b7",
+      "book": "Q2",
+      "lesson": "Bài 7",
+      "deadline": "24h00 ngày 24/11/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b7-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 7", "url": "https://forms.gle/Aq2hJsntJCiaHzmdA" },
+        { "id": "q2-b7-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 7_BTGT", "url": "https://forms.gle/T7VJty6YU1kNsemX6" }
+      ]
+    },
+    {
+      "id": "q2-b8",
+      "book": "Q2",
+      "lesson": "Bài 8",
+      "deadline": "24h00 ngày 30/11/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b8-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 8", "url": "https://forms.gle/Aei79gaPfBaQ3Gnj8" },
+        { "id": "q2-b8-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 8_BTGT", "url": "https://forms.gle/X716AFjTd9np7Tad6" },
+        { "id": "q2-b8-gram", "category": "Ôn tập ngữ pháp", "label": "Câu so sánh", "url": "https://forms.gle/L7im7TmVx6Btc7rH8" }
+      ]
+    },
+    {
+      "id": "q2-b9",
+      "book": "Q2",
+      "lesson": "Bài 9",
+      "deadline": "24h00 ngày 06/12/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b9-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 9", "url": "https://forms.gle/nRL38DA5LQdg4fbB8" },
+        { "id": "q2-b9-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 9_BTGT", "url": "https://forms.gle/4dfx1hqEcZVHwrzb9" }
+      ]
+    },
+    {
+      "id": "q2-b10",
+      "book": "Q2",
+      "lesson": "Bài 10",
+      "deadline": "24h00 ngày 07/12/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b10-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 10", "url": "https://forms.gle/t3awxdDwECMtdQ7D6" },
+        { "id": "q2-b10-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 10_BTGT", "url": "https://forms.gle/q1TEdNo2orN4HYWF6" }
+      ]
+    },
+    {
+      "id": "q2-b11",
+      "book": "Q2",
+      "lesson": "Bài 11",
+      "deadline": "24h00 ngày 07/12/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b11-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 11", "url": "https://forms.gle/Tzxvqbkj3w8fDTLF7" },
+        { "id": "q2-b11-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 11_BTGT", "url": "https://forms.gle/b8ywk3B3iac2zWQT6" }
+      ]
+    },
+    {
+      "id": "q2-b12",
+      "book": "Q2",
+      "lesson": "Bài 12",
+      "deadline": "24h00 ngày 13/12/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b12-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 12", "url": "https://forms.gle/9SRcBmECJ6EnadTL8" },
+        { "id": "q2-b12-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 12_BTGT", "url": "https://forms.gle/BkSytfuRjCg36eAp7" }
+      ]
+    },
+    {
+      "id": "q2-b13",
+      "book": "Q2",
+      "lesson": "Bài 13",
+      "deadline": "24h00 ngày 13/12/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "",
+      "links": [
+        { "id": "q2-b13-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 13", "url": "https://forms.gle/8P9TM8icqnfXiAJn9" },
+        { "id": "q2-b13-btgt", "category": "Bài tập trong Giáo trình", "label": "Bài 13_BTGT", "url": "https://forms.gle/BfbAfWdpKpjqtbwu9" }
+      ]
+    },
+    {
+      "id": "q2-b14",
+      "book": "Q2",
+      "lesson": "Bài 14",
+      "deadline": "24h00 ngày 20/12/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "Bài 14_BTGT (chưa gắn link)",
+      "links": [
+        { "id": "q2-b14-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 14", "url": "https://forms.gle/jYA3tALZpiAiNtFbA" }
+      ]
+    },
+    {
+      "id": "q2-b15",
+      "book": "Q2",
+      "lesson": "Bài 15",
+      "deadline": "24h00 ngày 20/12/2026",
+      "note": "",
+      "audioTask": "",
+      "otherTask": "Bài 15_BTGT (chưa gắn link)",
+      "links": [
+        { "id": "q2-b15-quiz", "category": "Bài kiểm tra nhỏ", "label": "Ôn tập bài 15", "url": "https://forms.gle/79yws79Aj4WTsbZ16" }
+      ]
+    }
+  ]
+}
 };
