@@ -25,7 +25,8 @@
       loadJsonWithFallback("data/members.json", bundled.members),
       loadJsonWithFallback("data/homework.json", bundled.homework),
       loadJsonWithFallback("data/form-links.json", bundled.formLinks),
-      loadJsonWithFallback("data/notices.json", bundled.notices)
+      loadJsonWithFallback("data/notices.json", bundled.notices),
+      loadJsonWithFallback("data/review-bank.json", bundled.reviewBank)
     ]).then(function (results) {
       return {
         classInfo: results[0] || {},
@@ -33,7 +34,8 @@
         members: results[2] || [],
         homework: results[3] || [],
         formLinks: results[4] || { sharedLinks: [], lessons: [] },
-        notices: results[5] || []
+        notices: results[5] || [],
+        reviewBank: results[6] || { lessons: [], speakingGenerator: { topics: [], grammarRules: [] } }
       };
     });
   }
@@ -43,7 +45,7 @@
     var parts = raw.split("/");
     var route = parts[0] || "home";
     var param = parts[1] || "";
-    if (["home", "about", "homework", "form-links", "notices", "schedule", "folders", "dictionary", "members"].indexOf(route) === -1) {
+    if (["home", "about", "homework", "form-links", "notices", "schedule", "review", "folders", "dictionary", "members"].indexOf(route) === -1) {
       route = "home";
     }
     return { route: route, param: param };
@@ -78,6 +80,8 @@
       global.ClassNoticesView.render(appEl, appData);
     } else if (parsed.route === "schedule") {
       global.ClassScheduleView.render(appEl, appData);
+    } else if (parsed.route === "review") {
+      global.ClassReviewView.render(appEl, appData, parsed.param);
     } else if (parsed.route === "folders") {
       global.ClassFoldersView.render(appEl, appData, parsed.param);
     } else if (parsed.route === "dictionary") {

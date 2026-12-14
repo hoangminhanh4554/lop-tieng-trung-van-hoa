@@ -28,7 +28,6 @@
   z-index: 9999;
   opacity: 0;
   transform: translate3d(-100px, -100px, 0);
-  transition: opacity 180ms ease;
   will-change: transform;
 }
 
@@ -44,28 +43,28 @@ body.has-custom-cursor.cursor-visible .custom-cursor-ring {
   margin-top: -4px;
   border-radius: 50%;
   background: var(--cinnabar);
-  box-shadow: 0 0 0 2px rgba(250, 246, 238, 0.85);
-  transition: width 150ms ease, height 150ms ease, margin 150ms ease, background 150ms ease, opacity 180ms ease;
+  box-shadow: 0 0 0 2px rgba(250, 246, 238, 0.9);
+  transition: width 90ms ease, height 90ms ease, margin 90ms ease, opacity 100ms ease;
 }
 
 .custom-cursor-ring {
-  width: 36px;
-  height: 36px;
-  margin-left: -18px;
-  margin-top: -18px;
+  width: 28px;
+  height: 28px;
+  margin-left: -14px;
+  margin-top: -14px;
   border-radius: 50%;
-  border: 1.5px solid rgba(185, 28, 28, 0.48);
-  background: rgba(212, 167, 60, 0.05);
+  border: 1.5px solid rgba(185, 28, 28, 0.45);
+  background: rgba(212, 167, 60, 0.04);
   display: flex;
   align-items: center;
   justify-content: center;
   transition:
-    width 200ms cubic-bezier(0.22, 1, 0.36, 1),
-    height 200ms cubic-bezier(0.22, 1, 0.36, 1),
-    margin 200ms cubic-bezier(0.22, 1, 0.36, 1),
-    background 200ms ease,
-    border-color 200ms ease,
-    opacity 180ms ease;
+    width 110ms ease-out,
+    height 110ms ease-out,
+    margin 110ms ease-out,
+    background 110ms ease-out,
+    border-color 110ms ease-out,
+    opacity 100ms ease;
 }
 
 .custom-cursor-label {

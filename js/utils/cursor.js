@@ -15,21 +15,19 @@
 
     var mouseX = -100;
     var mouseY = -100;
-    var ringX = -100;
-    var ringY = -100;
-    var rafId = null;
+    var rafPending = false;
+    var lastTarget = null;
 
-    function animate() {
-      ringX += (mouseX - ringX) * 0.18;
-      ringY += (mouseY - ringY) * 0.18;
-
-      dot.style.transform = "translate3d(" + mouseX + "px, " + mouseY + "px, 0)";
-      ring.style.transform = "translate3d(" + ringX + "px, " + ringY + "px, 0)";
-      rafId = global.requestAnimationFrame(animate);
+    function renderPosition() {
+      rafPending = false;
+      var pos = "translate3d(" + mouseX + "px, " + mouseY + "px, 0)";
+      dot.style.transform = pos;
+      ring.style.transform = pos;
     }
 
     function updateHoverState(target) {
-      if (!target || !(target instanceof Element)) return;
+      if (!target || !(target instanceof Element) || target === lastTarget) return;
+      lastTarget = target;
 
       var isTextField = target.closest("input, textarea, select, [contenteditable='true']");
       document.body.classList.toggle("cursor-text", Boolean(isTextField));
@@ -39,7 +37,7 @@
         document.body.classList.add("cursor-hover");
         var customLabel = interactive.getAttribute("data-cursor");
         if (customLabel) {
-          labelEl.textContent = customLabel;
+          if (labelEl.textContent !== customLabel) labelEl.textContent = customLabel;
           document.body.classList.add("cursor-has-label");
         } else {
           labelEl.textContent = "";
@@ -57,9 +55,11 @@
         mouseX = event.clientX;
         mouseY = event.clientY;
         if (!document.body.classList.contains("cursor-visible")) {
-          ringX = mouseX;
-          ringY = mouseY;
           document.body.classList.add("cursor-visible");
+        }
+        if (!rafPending) {
+          rafPending = true;
+          global.requestAnimationFrame(renderPosition);
         }
         updateHoverState(event.target);
       },
@@ -67,6 +67,7 @@
     );
 
     document.addEventListener("mouseleave", function () {
+      lastTarget = null;
       document.body.classList.remove("cursor-visible", "cursor-hover", "cursor-has-label");
     });
 
@@ -80,11 +81,12 @@
 
     function resyncCursorTarget() {
       if (mouseX < 0 || mouseY < 0) return;
-      var el = document.elementFromPoint(mouseX, mouseY);
-      updateHoverState(el);
+      lastTarget = null;
+      updateHoverState(document.elementFromPoint(mouseX, mouseY));
     }
 
     global.addEventListener("hashchange", function () {
+      lastTarget = null;
       document.body.classList.remove("cursor-hover", "cursor-has-label", "cursor-pressed");
       labelEl.textContent = "";
       global.setTimeout(resyncCursorTarget, 60);
@@ -105,10 +107,6 @@
       },
       { passive: true }
     );
-
-    if (!rafId) {
-      rafId = global.requestAnimationFrame(animate);
-    }
   }
 
   global.ClassCursor = {

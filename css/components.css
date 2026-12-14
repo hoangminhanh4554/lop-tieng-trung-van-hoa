@@ -1253,3 +1253,435 @@
   background: rgba(27, 101, 80, 0.06);
   border: 1px solid rgba(27, 101, 80, 0.2);
 }
+
+/* --- Review & Speaking Practice (#review) --- */
+.rev-filter-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.rev-select {
+  padding: 0.58rem 0.85rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  font-family: var(--font-vi);
+  font-size: 0.92rem;
+  min-width: 220px;
+}
+
+.rev-mode-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-soft);
+}
+
+.rev-progress-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-width: 190px;
+  font-size: 0.85rem;
+  color: var(--ink-secondary);
+}
+
+.rev-progress-track {
+  width: 100%;
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-subtle);
+  overflow: hidden;
+  border: 1px solid var(--border-soft);
+}
+
+.rev-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--jade), var(--cinnabar));
+  transition: width 200ms ease;
+}
+
+.rev-flashcard-stage {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.rev-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+
+.rev-flashcard {
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-xl);
+  padding: 2.25rem 1.5rem;
+  text-align: center;
+  min-height: 270px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.85rem;
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+  user-select: none;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.rev-flashcard:hover {
+  border-color: var(--cinnabar);
+}
+
+.rev-flashcard.is-flipped {
+  background: linear-gradient(180deg, rgba(255, 250, 240, 0.96), var(--bg-surface));
+  border-color: var(--gold);
+}
+
+.rev-card-hint {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.rev-card-hanzi {
+  font-size: clamp(2.4rem, 5vw, 3.4rem);
+  font-weight: 700;
+  color: var(--ink-primary);
+  line-height: 1.2;
+}
+
+.rev-flashcard-back {
+  padding-top: 0.9rem;
+  border-top: 1px dashed var(--border-strong);
+  width: 100%;
+  max-width: 460px;
+}
+
+.rev-card-pinyin {
+  font-size: 1.25rem;
+  color: var(--cinnabar);
+  font-weight: 600;
+}
+
+.rev-card-vi {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  margin-top: 0.3rem;
+}
+
+.rev-card-lesson-note {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  margin-top: 0.35rem;
+}
+
+.rev-card-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem;
+  margin-top: 1rem;
+}
+
+.rev-quiz-box,
+.rev-quiz-summary {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.rev-quiz-prompt {
+  text-align: center;
+  padding: 1rem 0 1.25rem;
+}
+
+.rev-quiz-zh {
+  font-size: clamp(2.2rem, 4.5vw, 3rem);
+  font-weight: 700;
+}
+
+.rev-quiz-sub {
+  margin-top: 0.35rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.rev-quiz-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.rev-quiz-option {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-paper);
+  color: var(--ink-primary);
+  text-align: left;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 120ms ease, background 120ms ease;
+}
+
+.rev-quiz-option:hover:not(:disabled) {
+  border-color: var(--cinnabar);
+  background: var(--bg-surface);
+}
+
+.rev-quiz-option.is-correct {
+  border-color: var(--jade);
+  background: var(--jade-soft);
+  color: var(--jade);
+}
+
+.rev-quiz-option.is-wrong {
+  border-color: var(--cinnabar);
+  background: var(--cinnabar-soft);
+  color: var(--cinnabar-deep);
+}
+
+.rev-quiz-letter {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+
+.rev-quiz-next-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+.rev-word-list {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.rev-word-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 0.85rem 1rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-md);
+}
+
+.rev-word-row.is-mastered {
+  border-color: rgba(27, 101, 80, 0.35);
+  background: rgba(27, 101, 80, 0.04);
+}
+
+.rev-word-main {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 190px;
+}
+
+.rev-word-zh {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.rev-word-vi {
+  flex: 1;
+  min-width: 180px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.rev-word-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.rev-sp-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.rev-sp-selects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+}
+
+.rev-prompt-card {
+  padding: 1.35rem;
+  border-left: 4px solid var(--cinnabar);
+}
+
+.rev-prompt-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.rev-prompt-title {
+  margin: 0.4rem 0 0.2rem;
+  font-size: 1.35rem;
+}
+
+.rev-timer-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.4rem;
+}
+
+.rev-timer-display {
+  font-variant-numeric: tabular-nums;
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: var(--cinnabar-deep);
+  background: var(--bg-subtle);
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-soft);
+}
+
+.rev-timer-btns {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.rev-prompt-vi {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0.85rem 0 0.65rem;
+}
+
+.rev-prompt-zh-box {
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-soft);
+}
+
+.rev-grammar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0.85rem;
+}
+
+.rev-grammar-card {
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-paper);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.rev-grammar-card.is-used {
+  border-color: var(--jade);
+  background: rgba(27, 101, 80, 0.05);
+}
+
+.rev-grammar-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.rev-grammar-name {
+  margin: 0.35rem 0 0;
+  font-size: 0.98rem;
+}
+
+.rev-grammar-pattern {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.84rem;
+  padding: 0.4rem 0.6rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  border: 1px dashed var(--border-strong);
+  color: var(--cinnabar-deep);
+  font-weight: 700;
+}
+
+.rev-grammar-desc {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+}
+
+.rev-grammar-example {
+  margin-top: 0.35rem;
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+}
+
+.rev-vocab-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-bottom: 1rem;
+}
+
+.rev-vocab-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.7rem;
+  border-radius: var(--radius-pill);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-soft);
+}
+
+.rev-draft-area textarea {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  font-family: var(--font-vi);
+  font-size: 0.96rem;
+  resize: vertical;
+}
+
+@media (max-width: 640px) {
+  .rev-quiz-grid {
+    grid-template-columns: 1fr;
+  }
+  .rev-timer-box {
+    align-items: flex-start;
+  }
+}

@@ -115,7 +115,7 @@
       "labelZh": "第二学期",
       "homeroomTeacher": "Thu Hằng",
       "classCode": "C5 · NN",
-      "note": "Khung giờ: Tiết 7 – 9 (Thứ Hai đến Thứ Sáu). Vui lòng kiểm tra lại số phòng bị khuất mép dưới ảnh nếu có sai lệch.",
+      "note": "Khung giờ: Tiết 7 – 9 (Thứ Hai đến Thứ Sáu).",
       "slots": [
         {
           "day": "Thứ Hai",
@@ -123,7 +123,7 @@
           "periods": "Tiết 7 – 9",
           "subject": "Tiếng TQ 2B",
           "instructor": "GV: Thu Lan",
-          "room": "108C1 (cần xác nhận)"
+          "room": "108C1"
         },
         {
           "day": "Thứ Ba",
@@ -131,7 +131,7 @@
           "periods": "Tiết 7 – 9",
           "subject": "Tiếng TQ 2A",
           "instructor": "GV: Thu Lan",
-          "room": "102C1 (cần xác nhận)"
+          "room": "102C1"
         },
         {
           "day": "Thứ Tư",
@@ -139,7 +139,7 @@
           "periods": "Tiết 7 – 9",
           "subject": "Tiếng TQ cơ bản",
           "instructor": "GV: Minh Tường",
-          "room": "107C1 (cần xác nhận)"
+          "room": "101C1"
         },
         {
           "day": "Thứ Năm",
@@ -147,7 +147,7 @@
           "periods": "Tiết 7 – 9",
           "subject": "Tiếng TQ 2B",
           "instructor": "GV: Thu Hằng",
-          "room": "203C1 (cần xác nhận)"
+          "room": "107C1"
         },
         {
           "day": "Thứ Sáu",
@@ -155,7 +155,7 @@
           "periods": "Tiết 7 – 9",
           "subject": "Tiếng TQ 2A",
           "instructor": "GV: Thu Hằng",
-          "room": "202C1 (cần xác nhận)"
+          "room": "108C1"
         }
       ]
     }

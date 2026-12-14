@@ -117,7 +117,7 @@ window.CHINESE_CLASS_DATA = {
       "labelZh": "第二学期",
       "homeroomTeacher": "Thu Hằng",
       "classCode": "C5 · NN",
-      "note": "Khung giờ: Tiết 7 – 9 (Thứ Hai đến Thứ Sáu). Vui lòng kiểm tra lại số phòng bị khuất mép dưới ảnh nếu có sai lệch.",
+      "note": "Khung giờ: Tiết 7 – 9 (Thứ Hai đến Thứ Sáu).",
       "slots": [
         {
           "day": "Thứ Hai",
@@ -125,7 +125,7 @@ window.CHINESE_CLASS_DATA = {
           "periods": "Tiết 7 – 9",
           "subject": "Tiếng TQ 2B",
           "instructor": "GV: Thu Lan",
-          "room": "108C1 (cần xác nhận)"
+          "room": "108C1"
         },
         {
           "day": "Thứ Ba",
@@ -133,7 +133,7 @@ window.CHINESE_CLASS_DATA = {
           "periods": "Tiết 7 – 9",
           "subject": "Tiếng TQ 2A",
           "instructor": "GV: Thu Lan",
-          "room": "102C1 (cần xác nhận)"
+          "room": "102C1"
         },
         {
           "day": "Thứ Tư",
@@ -141,7 +141,7 @@ window.CHINESE_CLASS_DATA = {
           "periods": "Tiết 7 – 9",
           "subject": "Tiếng TQ cơ bản",
           "instructor": "GV: Minh Tường",
-          "room": "107C1 (cần xác nhận)"
+          "room": "101C1"
         },
         {
           "day": "Thứ Năm",
@@ -149,7 +149,7 @@ window.CHINESE_CLASS_DATA = {
           "periods": "Tiết 7 – 9",
           "subject": "Tiếng TQ 2B",
           "instructor": "GV: Thu Hằng",
-          "room": "203C1 (cần xác nhận)"
+          "room": "107C1"
         },
         {
           "day": "Thứ Sáu",
@@ -157,7 +157,7 @@ window.CHINESE_CLASS_DATA = {
           "periods": "Tiết 7 – 9",
           "subject": "Tiếng TQ 2A",
           "instructor": "GV: Thu Hằng",
-          "room": "202C1 (cần xác nhận)"
+          "room": "108C1"
         }
       ]
     }
@@ -1109,5 +1109,659 @@ window.CHINESE_CLASS_DATA = {
     "summary": "Các bạn rà soát lại minh chứng tham gia sự kiện khoa, CLB và hoạt động tình nguyện để lớp trưởng tổng hợp trước kỳ nghỉ.",
     "details": "Ảnh chụp hoặc giấy xác nhận gửi về thư mục tổng hợp của lớp, ghi rõ Mã SV và Họ tên."
   }
-]
+],
+  reviewBank: {
+  "lessons": [
+    {
+      "id": "rev-q1-b1", "book": "Q1", "lesson": "Bài 1", "title": "你好 · Xin chào", "formUrl": "https://forms.gle/vTPf6AwXjXPuCt958",
+      "words": [
+        { "zh": "你好", "pinyin": "nǐ hǎo", "vi": "xin chào" },
+        { "zh": "吗", "pinyin": "ma", "vi": "không (trợ từ nghi vấn)" },
+        { "zh": "我", "pinyin": "wǒ", "vi": "tôi, mình" },
+        { "zh": "很", "pinyin": "hěn", "vi": "rất" },
+        { "zh": "呢", "pinyin": "ne", "vi": "còn... thì sao" },
+        { "zh": "也", "pinyin": "yě", "vi": "cũng" }
+      ]
+    },
+    {
+      "id": "rev-q1-b2", "book": "Q1", "lesson": "Bài 2", "title": "汉语不太难 · Tiếng Hán không khó lắm", "formUrl": "https://forms.gle/mAiKLghGfYqfj5dr5",
+      "words": [
+        { "zh": "忙", "pinyin": "máng", "vi": "bận" },
+        { "zh": "汉语", "pinyin": "Hànyǔ", "vi": "tiếng Hán" },
+        { "zh": "难", "pinyin": "nán", "vi": "khó" },
+        { "zh": "太", "pinyin": "tài", "vi": "quá, lắm" },
+        { "zh": "爸爸", "pinyin": "bàba", "vi": "bố" },
+        { "zh": "妈妈", "pinyin": "māma", "vi": "mẹ" },
+        { "zh": "都", "pinyin": "dōu", "vi": "đều" }
+      ]
+    },
+    {
+      "id": "rev-q1-b3", "book": "Q1", "lesson": "Bài 3", "title": "明天见 · Ngày mai gặp", "formUrl": "https://forms.gle/iHrmYNp3R8E6duoy9",
+      "words": [
+        { "zh": "学", "pinyin": "xué", "vi": "học" },
+        { "zh": "英语", "pinyin": "Yīngyǔ", "vi": "tiếng Anh" },
+        { "zh": "明天", "pinyin": "míngtiān", "vi": "ngày mai" },
+        { "zh": "见", "pinyin": "jiàn", "vi": "gặp" },
+        { "zh": "去", "pinyin": "qù", "vi": "đi" },
+        { "zh": "邮局", "pinyin": "yóujú", "vi": "bưu điện" },
+        { "zh": "银行", "pinyin": "yínháng", "vi": "ngân hàng" },
+        { "zh": "钱", "pinyin": "qián", "vi": "tiền" }
+      ]
+    },
+    {
+      "id": "rev-q1-b4", "book": "Q1", "lesson": "Bài 4", "title": "你去哪儿 · Bạn đi đâu đấy", "formUrl": "https://forms.gle/SDrV9zY1PK5j5UsTA",
+      "words": [
+        { "zh": "今天", "pinyin": "jīntiān", "vi": "hôm nay" },
+        { "zh": "星期", "pinyin": "xīngqī", "vi": "tuần, thứ" },
+        { "zh": "哪儿", "pinyin": "nǎr", "vi": "ở đâu" },
+        { "zh": "回", "pinyin": "huí", "vi": "về, quay lại" },
+        { "zh": "学校", "pinyin": "xuéxiào", "vi": "trường học" },
+        { "zh": "再见", "pinyin": "zàijiàn", "vi": "tạm biệt" },
+        { "zh": "对不起", "pinyin": "duìbuqǐ", "vi": "xin lỗi" },
+        { "zh": "没关系", "pinyin": "méi guānxi", "vi": "không sao đâu" }
+      ]
+    },
+    {
+      "id": "rev-q1-b5", "book": "Q1", "lesson": "Bài 5", "title": "这是王老师 · Đây là thầy Vương", "formUrl": "https://forms.gle/fY7wvL6oo7ipMc2u5",
+      "words": [
+        { "zh": "这", "pinyin": "zhè", "vi": "đây, này" },
+        { "zh": "是", "pinyin": "shì", "vi": "là" },
+        { "zh": "老师", "pinyin": "lǎoshī", "vi": "giáo viên" },
+        { "zh": "您", "pinyin": "nín", "vi": "ngài, thầy/cô (kính trọng)" },
+        { "zh": "请", "pinyin": "qǐng", "vi": "mời, xin" },
+        { "zh": "坐", "pinyin": "zuò", "vi": "ngồi" },
+        { "zh": "喝茶", "pinyin": "hē chá", "vi": "uống trà" },
+        { "zh": "谢谢", "pinyin": "xièxie", "vi": "cảm ơn" }
+      ]
+    },
+    {
+      "id": "rev-q1-b6", "book": "Q1", "lesson": "Bài 6", "title": "我学习汉语 · Tôi học tiếng Hán", "formUrl": "",
+      "words": [
+        { "zh": "请问", "pinyin": "qǐngwèn", "vi": "xin hỏi" },
+        { "zh": "叫", "pinyin": "jiào", "vi": "gọi là, tên là" },
+        { "zh": "名字", "pinyin": "míngzi", "vi": "tên" },
+        { "zh": "学习", "pinyin": "xuéxí", "vi": "học tập" },
+        { "zh": "汉字", "pinyin": "Hànzì", "vi": "chữ Hán" },
+        { "zh": "发音", "pinyin": "fāyīn", "vi": "phát âm" },
+        { "zh": "什么", "pinyin": "shénme", "vi": "cái gì" },
+        { "zh": "书", "pinyin": "shū", "vi": "sách" }
+      ]
+    },
+    {
+      "id": "rev-q1-b7", "book": "Q1", "lesson": "Bài 7", "title": "你吃什么 · Bạn ăn gì", "formUrl": "https://forms.gle/9gNQmQwkooYCfAtVA",
+      "words": [
+        { "zh": "中午", "pinyin": "zhōngwǔ", "vi": "buổi trưa" },
+        { "zh": "吃饭", "pinyin": "chī fàn", "vi": "ăn cơm" },
+        { "zh": "食堂", "pinyin": "shítáng", "vi": "nhà ăn, căng-tin" },
+        { "zh": "米饭", "pinyin": "mǐfàn", "vi": "cơm" },
+        { "zh": "要", "pinyin": "yào", "vi": "muốn, cần" },
+        { "zh": "碗", "pinyin": "wǎn", "vi": "bát" },
+        { "zh": "饺子", "pinyin": "jiǎozi", "vi": "bánh chẻo" },
+        { "zh": "面条", "pinyin": "miàntiáo", "vi": "mì sợi" }
+      ]
+    },
+    {
+      "id": "rev-q1-b8", "book": "Q1", "lesson": "Bài 8", "title": "苹果多少钱一斤 · Táo bao nhiêu tiền một cân", "formUrl": "https://forms.gle/28wrtX68AL8rkE1M9",
+      "words": [
+        { "zh": "买", "pinyin": "mǎi", "vi": "mua" },
+        { "zh": "水果", "pinyin": "shuǐguǒ", "vi": "hoa quả" },
+        { "zh": "苹果", "pinyin": "píngguǒ", "vi": "quả táo" },
+        { "zh": "多少", "pinyin": "duōshao", "vi": "bao nhiêu" },
+        { "zh": "块", "pinyin": "kuài", "vi": "đồng / tệ (khẩu ngữ)" },
+        { "zh": "贵", "pinyin": "guì", "vi": "đắt" },
+        { "zh": "便宜", "pinyin": "piányi", "vi": "rẻ" }
+      ]
+    },
+    {
+      "id": "rev-q1-b9", "book": "Q1", "lesson": "Bài 9", "title": "我换人民币 · Tôi đổi Nhân dân tệ", "formUrl": "https://forms.gle/KJJTP1MPHdXfAGZr7",
+      "words": [
+        { "zh": "上午", "pinyin": "shàngwǔ", "vi": "buổi sáng" },
+        { "zh": "下午", "pinyin": "xiàwǔ", "vi": "buổi chiều" },
+        { "zh": "图书馆", "pinyin": "túshūguǎn", "vi": "thư viện" },
+        { "zh": "换", "pinyin": "huàn", "vi": "đổi" },
+        { "zh": "人民币", "pinyin": "Rénmínbì", "vi": "Nhân dân tệ" },
+        { "zh": "一会儿", "pinyin": "yíhuìr", "vi": "một lát, một chút" },
+        { "zh": "先生", "pinyin": "xiānsheng", "vi": "ông, anh, ngài" }
+      ]
+    },
+    {
+      "id": "rev-q1-b10", "book": "Q1", "lesson": "Bài 10", "title": "他住哪儿 · Anh ấy sống ở đâu", "formUrl": "https://forms.gle/GMCnXpFk55a2rDSQ8",
+      "words": [
+        { "zh": "办公室", "pinyin": "bàngōngshì", "vi": "văn phòng" },
+        { "zh": "找", "pinyin": "zhǎo", "vi": "tìm" },
+        { "zh": "在", "pinyin": "zài", "vi": "ở, tại" },
+        { "zh": "住", "pinyin": "zhù", "vi": "sống, ở" },
+        { "zh": "房间", "pinyin": "fángjiān", "vi": "phòng" },
+        { "zh": "知道", "pinyin": "zhīdào", "vi": "biết" },
+        { "zh": "电话", "pinyin": "diànhuà", "vi": "điện thoại" },
+        { "zh": "号码", "pinyin": "hàomǎ", "vi": "số (điện thoại, nhà)" }
+      ]
+    },
+    {
+      "id": "rev-q1-b11", "book": "Q1", "lesson": "Bài 11", "title": "我们都是留学生 · Chúng tôi đều là du học sinh", "formUrl": "https://giaotrinhhannguulis.pages.dev/",
+      "words": [
+        { "zh": "先", "pinyin": "xiān", "vi": "trước" },
+        { "zh": "介绍", "pinyin": "jièshào", "vi": "giới thiệu" },
+        { "zh": "一下", "pinyin": "yíxià", "vi": "một chút (sau động từ)" },
+        { "zh": "欢迎", "pinyin": "huānyíng", "vi": "hoan nghênh, chào mừng" },
+        { "zh": "留学生", "pinyin": "liúxuéshēng", "vi": "du học sinh" },
+        { "zh": "认识", "pinyin": "rènshi", "vi": "quen biết" },
+        { "zh": "高兴", "pinyin": "gāoxìng", "vi": "vui mừng" }
+      ]
+    },
+    {
+      "id": "rev-q1-b12", "book": "Q1", "lesson": "Bài 12", "title": "你在哪个班学习 · Bạn học ở lớp nào", "formUrl": "https://forms.gle/Fz9br91ujutmTPRQ6",
+      "words": [
+        { "zh": "大学", "pinyin": "dàxué", "vi": "đại học" },
+        { "zh": "怎么样", "pinyin": "zěnmeyàng", "vi": "thế nào" },
+        { "zh": "觉得", "pinyin": "juéde", "vi": "cảm thấy" },
+        { "zh": "语法", "pinyin": "yǔfǎ", "vi": "ngữ pháp" },
+        { "zh": "比较", "pinyin": "bǐjiào", "vi": "tương đối, khá" },
+        { "zh": "容易", "pinyin": "róngyì", "vi": "dễ" },
+        { "zh": "同学", "pinyin": "tóngxué", "vi": "bạn cùng lớp" }
+      ]
+    },
+    {
+      "id": "rev-q1-b13", "book": "Q1", "lesson": "Bài 13", "title": "这是不是中药 · Đây có phải thuốc Đông y không", "formUrl": "https://forms.gle/dCVvtWzFm59TgfhA7",
+      "words": [
+        { "zh": "没有", "pinyin": "méiyǒu", "vi": "không có" },
+        { "zh": "箱子", "pinyin": "xiāngzi", "vi": "va-li, hộp" },
+        { "zh": "重", "pinyin": "zhòng", "vi": "nặng" },
+        { "zh": "轻", "pinyin": "qīng", "vi": "nhẹ" },
+        { "zh": "新", "pinyin": "xīn", "vi": "mới" },
+        { "zh": "旧", "pinyin": "jiù", "vi": "cũ" },
+        { "zh": "词典", "pinyin": "cídiǎn", "vi": "từ điển" }
+      ]
+    },
+    {
+      "id": "rev-q1-b14", "book": "Q1", "lesson": "Bài 14", "title": "你的车是新的还是旧的 · Xe của bạn mới hay cũ", "formUrl": "https://forms.gle/ctdiG8fNfi5wkEAN8",
+      "words": [
+        { "zh": "刚才", "pinyin": "gāngcái", "vi": "vừa nãy" },
+        { "zh": "自行车", "pinyin": "zìxíngchē", "vi": "xe đạp" },
+        { "zh": "颜色", "pinyin": "yánsè", "vi": "màu sắc" },
+        { "zh": "还是", "pinyin": "háishi", "vi": "hay là (câu hỏi)" },
+        { "zh": "客人", "pinyin": "kèrén", "vi": "khách" },
+        { "zh": "接", "pinyin": "jiē", "vi": "đón, nhận" },
+        { "zh": "开学", "pinyin": "kāixué", "vi": "khai giảng" }
+      ]
+    },
+    {
+      "id": "rev-q1-b15", "book": "Q1", "lesson": "Bài 15", "title": "你们公司有多少职员 · Công ty bạn có bao nhiêu nhân viên", "formUrl": "https://claude.ai/artifact/UvwP1WctPsH6qVodq8PoGT",
+      "words": [
+        { "zh": "照片", "pinyin": "zhàopiàn", "vi": "bức ảnh" },
+        { "zh": "看", "pinyin": "kàn", "vi": "xem, nhìn" },
+        { "zh": "做", "pinyin": "zuò", "vi": "làm" },
+        { "zh": "大夫", "pinyin": "dàifu", "vi": "bác sĩ" },
+        { "zh": "医院", "pinyin": "yīyuàn", "vi": "bệnh viện" },
+        { "zh": "公司", "pinyin": "gōngsī", "vi": "công ty" },
+        { "zh": "商店", "pinyin": "shāngdiàn", "vi": "cửa hàng" }
+      ]
+    },
+    {
+      "id": "rev-q2-b1", "book": "Q2", "lesson": "Bài 1", "title": "你每天几点起床 · Mỗi ngày mấy giờ bạn dậy", "formUrl": "https://forms.gle/s4wZgsfXfgdG6GfN7",
+      "words": [
+        { "zh": "每天", "pinyin": "měitiān", "vi": "mỗi ngày" },
+        { "zh": "起床", "pinyin": "qǐchuáng", "vi": "thức dậy" },
+        { "zh": "早上", "pinyin": "zǎoshang", "vi": "buổi sáng sớm" },
+        { "zh": "晚上", "pinyin": "wǎnshang", "vi": "buổi tối" },
+        { "zh": "半", "pinyin": "bàn", "vi": "rưỡi, một nửa" },
+        { "zh": "睡觉", "pinyin": "shuìjiào", "vi": "ngủ" },
+        { "zh": "上课", "pinyin": "shàngkè", "vi": "vào lớp, đi học" },
+        { "zh": "以后", "pinyin": "yǐhòu", "vi": "sau khi, sau này" }
+      ]
+    },
+    {
+      "id": "rev-q2-b2", "book": "Q2", "lesson": "Bài 2", "title": "我跟朋友一起去 · Tôi đi cùng bạn", "formUrl": "https://forms.gle/dG4HBNR1v3UQPBrE7",
+      "words": [
+        { "zh": "跟", "pinyin": "gēn", "vi": "cùng với" },
+        { "zh": "一起", "pinyin": "yìqǐ", "vi": "cùng nhau" },
+        { "zh": "打算", "pinyin": "dǎsuàn", "vi": "dự định" },
+        { "zh": "周末", "pinyin": "zhōumò", "vi": "cuối tuần" },
+        { "zh": "爬山", "pinyin": "páshān", "vi": "leo núi" },
+        { "zh": "运动", "pinyin": "yùndòng", "vi": "vận động, thể thao" },
+        { "zh": "经常", "pinyin": "jīngcháng", "vi": "thường xuyên" }
+      ]
+    },
+    {
+      "id": "rev-q2-b3", "book": "Q2", "lesson": "Bài 3", "title": "教学楼在图书馆北边 · Giảng đường ở phía bắc thư viện", "formUrl": "https://forms.gle/YiXQamxP2nLMepjV9",
+      "words": [
+        { "zh": "东边", "pinyin": "dōngbiān", "vi": "phía đông" },
+        { "zh": "西边", "pinyin": "xībiān", "vi": "phía tây" },
+        { "zh": "旁边", "pinyin": "pángbiān", "vi": "bên cạnh" },
+        { "zh": "中间", "pinyin": "zhōngjiān", "vi": "ở giữa" },
+        { "zh": "离", "pinyin": "lí", "vi": "cách (khoảng cách)" },
+        { "zh": "远", "pinyin": "yuǎn", "vi": "xa" },
+        { "zh": "近", "pinyin": "jìn", "vi": "gần" }
+      ]
+    },
+    {
+      "id": "rev-q2-b4", "book": "Q2", "lesson": "Bài 4", "title": "明天天气怎么样 · Thời tiết ngày mai thế nào", "formUrl": "https://forms.gle/o1DEkKYkzypEjbkU8",
+      "words": [
+        { "zh": "天气", "pinyin": "tiānqì", "vi": "thời tiết" },
+        { "zh": "下雨", "pinyin": "xià yǔ", "vi": "trời mưa" },
+        { "zh": "冷", "pinyin": "lěng", "vi": "lạnh" },
+        { "zh": "热", "pinyin": "rè", "vi": "nóng" },
+        { "zh": "暖和", "pinyin": "nuǎnhuo", "vi": "ấm áp" },
+        { "zh": "凉快", "pinyin": "liángkuai", "vi": "mát mẻ" },
+        { "zh": "晴", "pinyin": "qíng", "vi": "trời nắng, quang đãng" }
+      ]
+    },
+    {
+      "id": "rev-q2-b5", "book": "Q2", "lesson": "Bài 5", "title": "我现在在看书呢 · Bây giờ tôi đang đọc sách", "formUrl": "https://forms.gle/iXFZvDiqgqjtvtwc6",
+      "words": [
+        { "zh": "正在", "pinyin": "zhèngzài", "vi": "đang" },
+        { "zh": "音乐", "pinyin": "yīnyuè", "vi": "âm nhạc" },
+        { "zh": "预习", "pinyin": "yùxí", "vi": "chuẩn bị bài mới" },
+        { "zh": "复习", "pinyin": "fùxí", "vi": "ôn tập" },
+        { "zh": "生词", "pinyin": "shēngcí", "vi": "từ mới" },
+        { "zh": "课文", "pinyin": "kèwén", "vi": "bài khóa" },
+        { "zh": "聊天", "pinyin": "liáotiān", "vi": "nói chuyện phiếm" }
+      ]
+    },
+    {
+      "id": "rev-q2-b6", "book": "Q2", "lesson": "Bài 6", "title": "我去邮局寄包裹 · Tôi đi bưu điện gửi bưu kiện", "formUrl": "https://forms.gle/cmbXzKKQLZZmN3ay7",
+      "words": [
+        { "zh": "包裹", "pinyin": "bāoguǒ", "vi": "bưu kiện" },
+        { "zh": "顺便", "pinyin": "shùnbiàn", "vi": "tiện thể" },
+        { "zh": "帮", "pinyin": "bāng", "vi": "giúp đỡ" },
+        { "zh": "杂志", "pinyin": "zázhì", "vi": "tạp chí" },
+        { "zh": "报纸", "pinyin": "bàozhǐ", "vi": "báo giấy" },
+        { "zh": "拿", "pinyin": "ná", "vi": "cầm, lấy" },
+        { "zh": "逛街", "pinyin": "guàngjiē", "vi": "dạo phố" }
+      ]
+    },
+    {
+      "id": "rev-q2-b7", "book": "Q2", "lesson": "Bài 7", "title": "我的护照找到了 · Hộ chiếu của tôi tìm thấy rồi", "formUrl": "https://forms.gle/T7VJty6YU1kNsemX6",
+      "words": [
+        { "zh": "护照", "pinyin": "hùzhào", "vi": "hộ chiếu" },
+        { "zh": "找到", "pinyin": "zhǎodào", "vi": "tìm thấy" },
+        { "zh": "听懂", "pinyin": "tīngdǒng", "vi": "nghe hiểu" },
+        { "zh": "写完", "pinyin": "xiěwán", "vi": "viết xong" },
+        { "zh": "准备", "pinyin": "zhǔnbèi", "vi": "chuẩn bị" },
+        { "zh": "考试", "pinyin": "kǎoshì", "vi": "thi cử, kiểm tra" },
+        { "zh": "成绩", "pinyin": "chéngjì", "vi": "thành tích, điểm số" }
+      ]
+    },
+    {
+      "id": "rev-q2-b8", "book": "Q2", "lesson": "Bài 8", "title": "他比我高 · Anh ấy cao hơn tôi", "formUrl": "https://forms.gle/X716AFjTd9np7Tad6",
+      "words": [
+        { "zh": "比", "pinyin": "bǐ", "vi": "so với, hơn" },
+        { "zh": "更", "pinyin": "gèng", "vi": "càng, hơn nữa" },
+        { "zh": "最", "pinyin": "zuì", "vi": "nhất" },
+        { "zh": "差不多", "pinyin": "chàbuduō", "vi": "xấp xỉ, gần giống" },
+        { "zh": "高", "pinyin": "gāo", "vi": "cao" },
+        { "zh": "舒服", "pinyin": "shūfu", "vi": "thoải mái, dễ chịu" }
+      ]
+    },
+    {
+      "id": "rev-q2-b9", "book": "Q2", "lesson": "Bài 9", "title": "我去过北京 · Tôi đã từng đi Bắc Kinh", "formUrl": "https://forms.gle/4dfx1hqEcZVHwrzb9",
+      "words": [
+        { "zh": "过", "pinyin": "guo", "vi": "đã từng" },
+        { "zh": "旅游", "pinyin": "lǚyóu", "vi": "du lịch" },
+        { "zh": "长城", "pinyin": "Chángchéng", "vi": "Vạn Lý Trường Thành" },
+        { "zh": "照相", "pinyin": "zhàoxiàng", "vi": "chụp ảnh" },
+        { "zh": "有名", "pinyin": "yǒumíng", "vi": "nổi tiếng" },
+        { "zh": "风景", "pinyin": "fēngjǐng", "vi": "phong cảnh" },
+        { "zh": "文化", "pinyin": "wénhuà", "vi": "văn hóa" }
+      ]
+    },
+    {
+      "id": "rev-q2-b10", "book": "Q2", "lesson": "Bài 10", "title": "我学了两年汉语了 · Tôi đã học tiếng Hán 2 năm rồi", "formUrl": "https://forms.gle/q1TEdNo2orN4HYWF6",
+      "words": [
+        { "zh": "遍", "pinyin": "biàn", "vi": "lượt, lần (từ đầu đến cuối)" },
+        { "zh": "次", "pinyin": "cì", "vi": "lần" },
+        { "zh": "小时", "pinyin": "xiǎoshí", "vi": "tiếng đồng hồ" },
+        { "zh": "坚持", "pinyin": "jiānchí", "vi": "kiên trì" },
+        { "zh": "进步", "pinyin": "jìnbù", "vi": "tiến bộ" },
+        { "zh": "流利", "pinyin": "liúlì", "vi": "lưu loát" },
+        { "zh": "努力", "pinyin": "nǔlì", "vi": "nỗ lực" }
+      ]
+    },
+    {
+      "id": "rev-q2-b11", "book": "Q2", "lesson": "Bài 11", "title": "桌子上放着一本书 · Trên bàn đang đặt một quyển sách", "formUrl": "https://forms.gle/b8ywk3B3iac2zWQT6",
+      "words": [
+        { "zh": "着", "pinyin": "zhe", "vi": "đang (trạng thái tồn tại)" },
+        { "zh": "放", "pinyin": "fàng", "vi": "đặt, để" },
+        { "zh": "挂", "pinyin": "guà", "vi": "treo" },
+        { "zh": "穿", "pinyin": "chuān", "vi": "mặc, đi (giày)" },
+        { "zh": "桌子", "pinyin": "zhuōzi", "vi": "cái bàn" },
+        { "zh": "椅子", "pinyin": "yǐzi", "vi": "cái ghế" },
+        { "zh": "窗户", "pinyin": "chuānghu", "vi": "cửa sổ" }
+      ]
+    },
+    {
+      "id": "rev-q2-b12", "book": "Q2", "lesson": "Bài 12", "title": "我把作业做完了 · Tôi làm xong bài tập rồi", "formUrl": "https://forms.gle/BkSytfuRjCg36eAp7",
+      "words": [
+        { "zh": "把", "pinyin": "bǎ", "vi": "đem, lấy (câu chữ 把)" },
+        { "zh": "关", "pinyin": "guān", "vi": "đóng, tắt" },
+        { "zh": "开", "pinyin": "kāi", "vi": "mở, bật" },
+        { "zh": "整理", "pinyin": "zhěnglǐ", "vi": "sắp xếp, dọn dẹp" },
+        { "zh": "干净", "pinyin": "gānjìng", "vi": "sạch sẽ" },
+        { "zh": "忘", "pinyin": "wàng", "vi": "quên" },
+        { "zh": "记得", "pinyin": "jìde", "vi": "nhớ" }
+      ]
+    },
+    {
+      "id": "rev-q2-b13", "book": "Q2", "lesson": "Bài 13", "title": "快要放假了 · Sắp được nghỉ rồi", "formUrl": "https://forms.gle/BfbAfWdpKpjqtbwu9",
+      "words": [
+        { "zh": "快要", "pinyin": "kuàiyào", "vi": "sắp sửa" },
+        { "zh": "放假", "pinyin": "fàngjià", "vi": "được nghỉ lễ/nghỉ hè" },
+        { "zh": "春节", "pinyin": "Chūnjié", "vi": "Tết Nguyên Đán" },
+        { "zh": "热闹", "pinyin": "rènao", "vi": "náo nhiệt, vui vẻ" },
+        { "zh": "礼物", "pinyin": "lǐwù", "vi": "quà tặng" },
+        { "zh": "祝", "pinyin": "zhù", "vi": "chúc" }
+      ]
+    },
+    {
+      "id": "rev-q2-b14", "book": "Q2", "lesson": "Bài 14", "title": "我的眼镜被他摔坏了 · Kính của tôi bị cậu ấy làm hỏng rồi", "formUrl": "",
+      "words": [
+        { "zh": "被", "pinyin": "bèi", "vi": "bị, được (câu bị động)" },
+        { "zh": "眼镜", "pinyin": "yǎnjìng", "vi": "kính mắt" },
+        { "zh": "修", "pinyin": "xiū", "vi": "sửa chữa" },
+        { "zh": "关心", "pinyin": "guānxīn", "vi": "quan tâm" },
+        { "zh": "小心", "pinyin": "xiǎoxīn", "vi": "cẩn thận" },
+        { "zh": "影响", "pinyin": "yǐngxiǎng", "vi": "ảnh hưởng" }
+      ]
+    },
+    {
+      "id": "rev-q2-b15", "book": "Q2", "lesson": "Bài 15", "title": "越来越好了 · Ngày càng tốt hơn rồi", "formUrl": "",
+      "words": [
+        { "zh": "越来越", "pinyin": "yuèláiyuè", "vi": "ngày càng..." },
+        { "zh": "习惯", "pinyin": "xíguàn", "vi": "thói quen, quen với" },
+        { "zh": "环境", "pinyin": "huánjìng", "vi": "môi trường" },
+        { "zh": "丰富", "pinyin": "fēngfù", "vi": "phong phú" },
+        { "zh": "感谢", "pinyin": "gǎnxiè", "vi": "cảm ơn, biết ơn" },
+        { "zh": "希望", "pinyin": "xīwàng", "vi": "hy vọng" }
+      ]
+    }
+  ],
+  "speakingGenerator": {
+    "topics": [
+      {
+        "id": "sp-hsk1-family",
+        "level": "HSK 1",
+        "titleVi": "Giới thiệu bản thân & Gia đình",
+        "titleZh": "介绍自己和家人",
+        "pinyin": "Jièshào zìjǐ hé jiārén",
+        "promptVi": "Hãy nói một đoạn khoảng 5–7 câu giới thiệu tên, tuổi, quê quán, gia đình bạn có mấy người và công việc/sở thích của các thành viên.",
+        "promptZh": "请你用五到七句话介绍一下你自己和你的家人。",
+        "promptPinyin": "Qǐng nǐ yòng wǔ dào qī jù huà jièshào yíxià nǐ zìjǐ hé nǐ de jiārén.",
+        "vocab": [
+          { "zh": "叫", "pinyin": "jiào", "vi": "tên là" },
+          { "zh": "家", "pinyin": "jiā", "vi": "gia đình" },
+          { "zh": "口人", "pinyin": "kǒu rén", "vi": "người (đếm thành viên)" },
+          { "zh": "工作", "pinyin": "gōngzuò", "vi": "làm việc" },
+          { "zh": "喜欢", "pinyin": "xǐhuan", "vi": "thích" }
+        ]
+      },
+      {
+        "id": "sp-hsk1-daily",
+        "level": "HSK 1",
+        "titleVi": "Một ngày học tập của bạn",
+        "titleZh": "我的一天",
+        "pinyin": "Wǒ de yì tiān",
+        "promptVi": "Kể lại lịch trình một ngày thường của bạn: buổi sáng mấy giờ đi học, buổi trưa ăn gì, buổi chiều làm gì và buổi tối ôn bài ở đâu.",
+        "promptZh": "请说说你平时的一天是怎么过的，上午、中午和晚上做什么。",
+        "promptPinyin": "Qǐng shuōshuo nǐ píngshí de yì tiān shì zěnme guò de, shàngwǔ, zhōngwǔ hé wǎnshang zuò shénme.",
+        "vocab": [
+          { "zh": "上午", "pinyin": "shàngwǔ", "vi": "buổi sáng" },
+          { "zh": "中午", "pinyin": "zhōngwǔ", "vi": "buổi trưa" },
+          { "zh": "学校", "pinyin": "xuéxiào", "vi": "trường học" },
+          { "zh": "图书馆", "pinyin": "túshūguǎn", "vi": "thư viện" },
+          { "zh": "回家", "pinyin": "huí jiā", "vi": "về nhà" }
+        ]
+      },
+      {
+        "id": "sp-hsk1-shopping",
+        "level": "HSK 1",
+        "titleVi": "Đi mua hoa quả hoặc đồ dùng",
+        "titleZh": "买东西",
+        "pinyin": "Mǎi dōngxi",
+        "promptVi": "Hãy kể lại một lần bạn đi cửa hàng mua hoa quả hoặc sách vở: bạn đi cùng ai, mua những gì, giá cả đắt hay rẻ.",
+        "promptZh": "请说说你去商店买水果或买书的情况，东西贵不贵。",
+        "promptPinyin": "Qǐng shuōshuo nǐ qù shāngdiàn mǎi shuǐguǒ huò mǎi shū de qíngkuàng, dōngxi guì bu guì.",
+        "vocab": [
+          { "zh": "商店", "pinyin": "shāngdiàn", "vi": "cửa hàng" },
+          { "zh": "苹果", "pinyin": "píngguǒ", "vi": "táo" },
+          { "zh": "多少钱", "pinyin": "duōshao qián", "vi": "bao nhiêu tiền" },
+          { "zh": "块", "pinyin": "kuài", "vi": "tệ/đồng" },
+          { "zh": "便宜", "pinyin": "piányi", "vi": "rẻ" }
+        ]
+      },
+      {
+        "id": "sp-hsk1-study",
+        "level": "HSK 1",
+        "titleVi": "Việc học tiếng Trung & Lớp 26C5",
+        "titleZh": "学习汉语",
+        "pinyin": "Xuéxí Hànyǔ",
+        "promptVi": "Chia sẻ về việc học tiếng Trung của bạn: bạn học ở lớp nào, cảm thấy phát âm và chữ Hán thế nào, thầy cô và bạn học ra sao.",
+        "promptZh": "请介绍一下你学习汉语的情况，你觉得发音和汉字怎么样？",
+        "promptPinyin": "Qǐng jièshào yíxià nǐ xuéxí Hànyǔ de qíngkuàng, nǐ juéde fāyīn hé Hànzì zěnmeyàng?",
+        "vocab": [
+          { "zh": "汉语", "pinyin": "Hànyǔ", "vi": "tiếng Hán" },
+          { "zh": "汉字", "pinyin": "Hànzì", "vi": "chữ Hán" },
+          { "zh": "发音", "pinyin": "fāyīn", "vi": "phát âm" },
+          { "zh": "容易", "pinyin": "róngyì", "vi": "dễ" },
+          { "zh": "同学", "pinyin": "tóngxué", "vi": "bạn học" }
+        ]
+      },
+      {
+        "id": "sp-hsk1-food",
+        "level": "HSK 1",
+        "titleVi": "Món ăn & Đồ uống yêu thích",
+        "titleZh": "我喜欢吃的菜",
+        "pinyin": "Wǒ xǐhuan chī de cài",
+        "promptVi": "Nói về món ăn và đồ uống bạn thích (cơm, bánh chẻo, mì, trà...), bạn thường ăn ở nhà ăn hay ở nhà với ai.",
+        "promptZh": "请说说你喜欢吃什么菜、喝什么，常在哪儿吃？",
+        "promptPinyin": "Qǐng shuōshuo nǐ xǐhuan chī shénme cài, hē shénme, cháng zài nǎr chī?",
+        "vocab": [
+          { "zh": "食堂", "pinyin": "shítáng", "vi": "nhà ăn" },
+          { "zh": "饺子", "pinyin": "jiǎozi", "vi": "bánh chẻo" },
+          { "zh": "米饭", "pinyin": "mǐfàn", "vi": "cơm" },
+          { "zh": "喝茶", "pinyin": "hē chá", "vi": "uống trà" },
+          { "zh": "好吃", "pinyin": "hǎochī", "vi": "ngon" }
+        ]
+      },
+      {
+        "id": "sp-hsk2-weekend",
+        "level": "HSK 2",
+        "titleVi": "Kế hoạch cuối tuần & Thể thao",
+        "titleZh": "周末的打算",
+        "pinyin": "Zhōumò de dǎsuàn",
+        "promptVi": "Hãy nói về kế hoạch cuối tuần này của bạn: thời tiết dự báo thế nào, bạn định đi đâu cùng ai và sẽ chơi môn thể thao hay hoạt động gì.",
+        "promptZh": "请说说你这个周末打算做什么，天气怎么样，跟谁一起去？",
+        "promptPinyin": "Qǐng shuōshuo nǐ zhège zhōumò dǎsuàn zuò shénme, tiānqì zěnmeyàng, gēn shéi yìqǐ qù?",
+        "vocab": [
+          { "zh": "周末", "pinyin": "zhōumò", "vi": "cuối tuần" },
+          { "zh": "打算", "pinyin": "dǎsuàn", "vi": "dự định" },
+          { "zh": "爬山", "pinyin": "páshān", "vi": "leo núi" },
+          { "zh": "天气", "pinyin": "tiānqì", "vi": "thời tiết" },
+          { "zh": "舒服", "pinyin": "shūfu", "vi": "thoải mái" }
+        ]
+      },
+      {
+        "id": "sp-hsk2-travel",
+        "level": "HSK 2",
+        "titleVi": "Kể về một chuyến du lịch / nơi từng đến",
+        "titleZh": "一次难忘的旅游",
+        "pinyin": "Yí cì nánwàng de lǚyóu",
+        "promptVi": "Kể về một địa điểm bạn đã từng đi hoặc rất muốn đi du lịch: phong cảnh, đồ ăn nổi tiếng và cảm nhận của bạn.",
+        "promptZh": "请介绍一下你去过或者想去旅游的一个地方。",
+        "promptPinyin": "Qǐng jièshào yíxià nǐ qùguo huòzhě xiǎng qù lǚyóu de yígè dìfang.",
+        "vocab": [
+          { "zh": "旅游", "pinyin": "lǚyóu", "vi": "du lịch" },
+          { "zh": "有名", "pinyin": "yǒumíng", "vi": "nổi tiếng" },
+          { "zh": "风景", "pinyin": "fēngjǐng", "vi": "phong cảnh" },
+          { "zh": "照相", "pinyin": "zhàoxiàng", "vi": "chụp ảnh" },
+          { "zh": "文化", "pinyin": "wénhuà", "vi": "văn hóa" }
+        ]
+      },
+      {
+        "id": "sp-hsk2-compare",
+        "level": "HSK 2",
+        "titleVi": "So sánh hai mùa hoặc hai thành phố",
+        "titleZh": "对比季节或城市",
+        "pinyin": "Duìbǐ jìjié huò chéngshì",
+        "promptVi": "So sánh thời tiết, nhịp sống hoặc đồ ăn giữa mùa hè và mùa đông (hoặc giữa quê hương bạn và Hà Nội).",
+        "promptZh": "请比较一下夏天和冬天（或者你的家乡和河内）有什么不一样。",
+        "promptPinyin": "Qǐng bǐjiào yíxià xiàtiān hé dōngtiān (huòzhě nǐ de jiāxiāng hé Hénèi) yǒu shénme bù yíyàng.",
+        "vocab": [
+          { "zh": "暖和", "pinyin": "nuǎnhuo", "vi": "ấm áp" },
+          { "zh": "凉快", "pinyin": "liángkuai", "vi": "mát mẻ" },
+          { "zh": "热闹", "pinyin": "rènao", "vi": "náo nhiệt" },
+          { "zh": "交通", "pinyin": "jiāotōng", "vi": "giao thông" },
+          { "zh": "环境", "pinyin": "huánjìng", "vi": "môi trường" }
+        ]
+      },
+      {
+        "id": "sp-hsk2-habit",
+        "level": "HSK 2",
+        "titleVi": "Phương pháp & Sự tiến bộ khi học tiếng Hán",
+        "titleZh": "学汉语的收获",
+        "pinyin": "Xué Hànyǔ de shōuhuò",
+        "promptVi": "Bạn đã học tiếng Trung được bao lâu rồi? Hàng ngày bạn chuẩn bị bài và ôn từ mới thế nào, trình độ hiện tại thay đổi ra sao?",
+        "promptZh": "你学了多长时间汉语了？平时怎么预习和复习？现在有什么进步？",
+        "promptPinyin": "Nǐ xuéle duō cháng shíjiān Hànyǔ le? Píngshí zěnme yùxí hé fùxí? Xiànzài yǒu shénme jìnbù?",
+        "vocab": [
+          { "zh": "坚持", "pinyin": "jiānchí", "vi": "kiên trì" },
+          { "zh": "预习", "pinyin": "yùxí", "vi": "chuẩn bị bài" },
+          { "zh": "复习", "pinyin": "fùxí", "vi": "ôn tập" },
+          { "zh": "进步", "pinyin": "jìnbù", "vi": "tiến bộ" },
+          { "zh": "流利", "pinyin": "liúlì", "vi": "lưu loát" }
+        ]
+      },
+      {
+        "id": "sp-hsk2-room",
+        "level": "HSK 2",
+        "titleVi": "Miêu tả phòng học hoặc căn phòng của bạn",
+        "titleZh": "我的房间",
+        "pinyin": "Wǒ de fángjiān",
+        "promptVi": "Miêu tả căn phòng của bạn hoặc lớp học: xung quanh có những đồ vật nào đặt ở đâu, bạn sắp xếp phòng như thế nào cho gọn gàng.",
+        "promptZh": "请介绍一下你的房间或教室，里面放着什么，你是怎么整理的。",
+        "promptPinyin": "Qǐng jièshào yíxià nǐ de fángjiān huò jiàoshì, lǐmiàn fàngzhe shénme, nǐ shì zěnme zhěnglǐ de.",
+        "vocab": [
+          { "zh": "桌子", "pinyin": "zhuōzi", "vi": "cái bàn" },
+          { "zh": "旁边", "pinyin": "pángbiān", "vi": "bên cạnh" },
+          { "zh": "整理", "pinyin": "zhěnglǐ", "vi": "sắp xếp" },
+          { "zh": "干净", "pinyin": "gānjìng", "vi": "sạch sẽ" },
+          { "zh": "照片", "pinyin": "zhàopiàn", "vi": "ảnh" }
+        ]
+      }
+    ],
+    "grammarRules": [
+      {
+        "id": "gr-hsk1-zai",
+        "level": "HSK 1",
+        "name": "Trạng ngữ chỉ địa điểm (在 + Nơi chốn + Động từ)",
+        "pattern": "Chủ ngữ + 在 + Địa điểm + Động từ (+ Tân ngữ)",
+        "explanation": "Dùng để diễn tả ai đó làm việc gì tại một địa điểm nào đó (địa điểm đứng trước động từ).",
+        "example": { "zh": "我常常在图书馆学习汉语。", "pinyin": "Wǒ chángcháng zài túshūguǎn xuéxí Hànyǔ.", "vi": "Tôi thường học tiếng Hán ở thư viện." }
+      },
+      {
+        "id": "gr-hsk1-taile",
+        "level": "HSK 1",
+        "name": "Cấu trúc cảm thán 太...了",
+        "pattern": "太 + Tính từ + 了！",
+        "explanation": "Nhấn mạnh mức độ cao, cảm xúc khen ngợi hoặc than phiền (... quá rồi!).",
+        "example": { "zh": "今天的饺子太好吃了！", "pinyin": "Jīntiān de jiǎozi tài hǎochī le!", "vi": "Bánh chẻo hôm nay ngon quá đi!" }
+      },
+      {
+        "id": "gr-hsk1-xiang",
+        "level": "HSK 1",
+        "name": "Động từ năng nguyện 想 / 要",
+        "pattern": "Chủ ngữ + 想 / 要 + Động từ (+ Tân ngữ)",
+        "explanation": "Diễn đạt mong muốn, dự định (想 nhẹ nhàng hơn; 要 thể hiện quyết tâm hoặc yêu cầu).",
+        "example": { "zh": "我想去中国留学，还要学写书法。", "pinyin": "Wǒ xiǎng qù Zhōngguó liúxué, hái yào xué xiě shūfǎ.", "vi": "Tôi muốn đi Trung Quốc du học, còn muốn học viết thư pháp." }
+      },
+      {
+        "id": "gr-hsk1-shide",
+        "level": "HSK 1",
+        "name": "Câu định ngữ với 的",
+        "pattern": "Định ngữ (Sở hữu / Tính chất) + 的 + Danh từ",
+        "explanation": "Kết nối phần mô tả hoặc sở hữu đứng trước danh từ trung tâm.",
+        "example": { "zh": "这是我买的新的汉语词典。", "pinyin": "Zhè shì wǒ mǎi de xīn de Hànyǔ cídiǎn.", "vi": "Đây là cuốn từ điển tiếng Hán mới mà tôi mua." }
+      },
+      {
+        "id": "gr-hsk1-haishi",
+        "level": "HSK 1",
+        "name": "Câu hỏi lựa chọn hoặc so sánh với 还是 / 或者",
+        "pattern": "A + 还是 + B？ / A + 或者 + B",
+        "explanation": "还是 dùng trong câu hỏi lựa chọn; 或者 dùng trong câu trần thuật (hoặc là).",
+        "example": { "zh": "周末你喜欢在家看书还是出去玩？", "pinyin": "Zhōumò nǐ xǐhuan zài jiā kànshū háishi chūqù wán?", "vi": "Cuối tuần bạn thích ở nhà đọc sách hay ra ngoài chơi?" }
+      },
+      {
+        "id": "gr-hsk1-dou",
+        "level": "HSK 1",
+        "name": "Phó từ phạm vi 都 (đều)",
+        "pattern": "Chủ ngữ số nhiều + 都 + Động từ / Tính từ",
+        "explanation": "Đứng trước động từ hoặc tính từ để tổng hợp toàn bộ đối tượng được nhắc đến.",
+        "example": { "zh": "我们班的同学都很喜欢学汉语。", "pinyin": "Wǒmen bān de tóngxué dōu hěn xǐhuan xué Hànyǔ.", "vi": "Các bạn trong lớp chúng tôi đều rất thích học tiếng Hán." }
+      },
+      {
+        "id": "gr-hsk2-bi",
+        "level": "HSK 2",
+        "name": "Câu so sánh hơn với 比",
+        "pattern": "A + 比 + B + Tính từ (+ 一点儿 / 得多 / 数量)",
+        "explanation": "So sánh sự khác biệt về tính chất giữa A và B (không dùng 很 trước tính từ).",
+        "example": { "zh": "河内的冬天比夏天凉快得多。", "pinyin": "Hénèi de dōngtiān bǐ xiàtiān liángkuai de duō.", "vi": "Mùa đông ở Hà Nội mát hơn mùa hè nhiều." }
+      },
+      {
+        "id": "gr-hsk2-yinwei",
+        "level": "HSK 2",
+        "name": "Cặp liên từ nhân quả 因为...所以...",
+        "pattern": "因为 + Nguyên nhân，所以 + Kết quả",
+        "explanation": "Giải thích lý do và kết quả một cách mạch lạc trong đoạn văn.",
+        "example": { "zh": "因为每天都坚持复习，所以我的汉语进步很快。", "pinyin": "Yīnwèi měitiān dōu jiānchí fùxí, suǒyǐ wǒ de Hànyǔ jìnbù hěn kuài.", "vi": "Vì mỗi ngày đều kiên trì ôn tập nên tiếng Hán của tôi tiến bộ rất nhanh." }
+      },
+      {
+        "id": "gr-hsk2-suiran",
+        "level": "HSK 2",
+        "name": "Cặp liên từ nhượng bộ 虽然...但是...",
+        "pattern": "虽然 + Vế 1，但是 + Vế 2",
+        "explanation": "Diễn đạt ý đối lập (Tuy... nhưng...).",
+        "example": { "zh": "虽然汉字有点儿难，但是我觉得很有意思。", "pinyin": "Suīrán Hànzì yǒudiǎnr nán, dànshì wǒ juéde hěn yǒu yìsi.", "vi": "Tuy chữ Hán hơi khó nhưng tôi thấy rất thú vị." }
+      },
+      {
+        "id": "gr-hsk2-guo",
+        "level": "HSK 2",
+        "name": "Trợ từ động thái 过 (đã từng trải nghiệm)",
+        "pattern": "Chủ ngữ + Động từ + 过 (+ Tân ngữ)",
+        "explanation": "Kể về một kinh nghiệm đã từng xảy ra trong quá khứ (phủ định dùng 没 + V + 过).",
+        "example": { "zh": "我以前吃过北京烤鸭，味道真不错。", "pinyin": "Wǒ yǐqián chīguo Běijīng kǎoyā, wèidao zhēn búcuò.", "vi": "Trước đây tôi từng ăn vịt quay Bắc Kinh rồi, vị ngon thật sự." }
+      },
+      {
+        "id": "gr-hsk2-ba",
+        "level": "HSK 2",
+        "name": "Câu chữ 把 (Xử lý đối tượng)",
+        "pattern": "Chủ ngữ + 把 + Tân ngữ xác định + Động từ + Thành phần khác",
+        "explanation": "Nhấn mạnh việc tác động, di chuyển hoặc xử lý xong xuôi một đối tượng cụ thể.",
+        "example": { "zh": "我已经把房间整理得干干净净了。", "pinyin": "Wǒ yǐjīng bǎ fángjiān zhěnglǐ de gāngānjìngjìng le.", "vi": "Tôi đã dọn dẹp căn phòng sạch sẽ tinh tươm rồi." }
+      },
+      {
+        "id": "gr-hsk2-zhe",
+        "level": "HSK 2",
+        "name": "Trợ từ trạng thái 着 (tồn tại / tiếp diễn)",
+        "pattern": "Nơi chốn + Động từ + 着 + Danh từ",
+        "explanation": "Miêu tả trạng thái đang tồn tại của người hoặc vật ở một vị trí.",
+        "example": { "zh": "桌子上放着两本汉语书和一杯茶。", "pinyin": "Zhuōzi shàng fàngzhe liǎng běn Hànyǔ shū hé yì bēi chá.", "vi": "Trên bàn đang đặt hai quyển sách tiếng Hán và một tách trà." }
+      },
+      {
+        "id": "gr-hsk2-yuelaiyue",
+        "level": "HSK 2",
+        "name": "Cấu trúc biến đổi 越来越...",
+        "pattern": "Chủ ngữ + 越来越 + Tính từ / Động từ tâm lý",
+        "explanation": "Diễn đạt mức độ thay đổi tăng dần theo thời gian (ngày càng...).",
+        "example": { "zh": "现在我说汉语说得越来越流利了。", "pinyin": "Xiànzài wǒ shuō Hànyǔ shuō de yuèláiyuè liúlì le.", "vi": "Bây giờ tôi nói tiếng Hán ngày càng lưu loát rồi." }
+      },
+      {
+        "id": "gr-hsk2-kuaiyao",
+        "level": "HSK 2",
+        "name": "Cấu trúc sắp xảy ra 快要...了 / 要...了",
+        "pattern": "Chủ ngữ + (快)要 + Sự việc + 了",
+        "explanation": "Báo hiệu một hành động hoặc thời điểm sắp sửa diễn ra.",
+        "example": { "zh": "快要放假了，我打算跟朋友去旅游。", "pinyin": "Kuàiyào fàngjià le, wǒ dǎsuàn gēn péngyou qù lǚyóu.", "vi": "Sắp được nghỉ lễ rồi, tôi dự định đi du lịch cùng bạn." }
+      }
+    ]
+  }
+}
 };

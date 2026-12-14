@@ -124,7 +124,7 @@
       '      <p class="pinyin-text" style="margin:0; font-size:0.98rem;">' + B.escapeHtml(info.className.pinyin) + "</p>" +
       '      <p class="hero-desc">' + B.escapeHtml(info.tagline) + "</p>" +
       '      <div class="hero-cta">' +
-      '        <a href="#folders" class="btn btn-primary" data-cursor="Mở kho">Mở Thư mục Tài liệu</a>' +
+      '        <a href="#review" class="btn btn-primary" data-cursor="Ôn tập">Ôn tập Từ mới &amp; Luyện nói</a>' +
       '        <a href="#form-links" class="btn btn-secondary" data-cursor="Google Form">Bài tập Link (Q1–Q2)</a>' +
       '        <a href="#homework" class="btn btn-secondary" data-cursor="Bài tập">Thông báo bài tập</a>' +
       '        <a href="#dictionary" class="btn btn-secondary" data-cursor="Tra từ">Tra Từ điển</a>' +
@@ -143,10 +143,10 @@
       '  <section class="section-block">' +
       '    <div class="section-head">' +
       "      <div>" +
-      '        <h2 class="section-title">Thư mục Tổng hợp Thông tin <span class="zh-display">资料目录</span></h2>' +
-      '        <p class="section-desc">Truy cập nhanh giáo trình HSK, góc văn hóa Trung Hoa và quy định lớp học.</p>' +
+      '        <h2 class="section-title">Tài liệu Trọng tâm &amp; Kho Ôn tập <span class="zh-display">复习与资料</span></h2>' +
+      '        <p class="section-desc">Truy cập nhanh kho từ mới Q1–Q2, đề luyện nói HSK 1–2, giáo trình và góc văn hóa lớp 26C5.</p>' +
       "      </div>" +
-      '      <a href="#folders" class="btn btn-secondary btn-sm" data-cursor="Tất cả">Xem toàn bộ cây thư mục →</a>' +
+      '      <a href="#review" class="btn btn-secondary btn-sm" data-cursor="Ôn tập">Vào mục Ôn tập từ mới &amp; nói →</a>' +
       "    </div>" +
       '    <div class="grid-3">' + folderCardsHtml + "</div>" +
       "  </section>" +
