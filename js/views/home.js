@@ -69,16 +69,18 @@
       })
       .join("");
 
-    var announcementsHtml = (info.announcements || [])
+    var noticesList = (data.notices && data.notices.length ? data.notices : info.announcements) || [];
+    var announcementsHtml = noticesList
+      .slice(0, 3)
       .map(function (ann) {
         return (
           '<article class="surface-card" style="padding:18px 20px;">' +
           '  <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">' +
-          '    <span class="badge badge-cinnabar">' + B.escapeHtml(ann.tag) + "</span>" +
+          '    <span class="badge badge-cinnabar">' + B.escapeHtml(ann.category || ann.tag) + "</span>" +
           '    <time style="font-size:0.8rem; color:var(--ink-muted);">' + B.escapeHtml(ann.date) + "</time>" +
           "  </div>" +
           '  <h3 style="margin:10px 0 6px; font-size:1.02rem;">' + B.escapeHtml(ann.title) + "</h3>" +
-          '  <p style="margin:0; font-size:0.9rem; color:var(--ink-secondary);">' + B.escapeHtml(ann.detail) + "</p>" +
+          '  <p style="margin:0; font-size:0.9rem; color:var(--ink-secondary);">' + B.escapeHtml(ann.summary || ann.detail) + "</p>" +
           "</article>"
         );
       })
@@ -151,9 +153,10 @@
       '  <section class="section-block">' +
       '    <div class="section-head">' +
       "      <div>" +
-      '        <h2 class="section-title">Bảng tin Lớp học <span class="zh-display">班级公告</span></h2>' +
-      '        <p class="section-desc">Cập nhật lịch sinh hoạt, workshop văn hóa và tài liệu mới nhất.</p>' +
+      '        <h2 class="section-title">Thông báo Khác &amp; Hoạt động <span class="zh-display">其他通知</span></h2>' +
+      '        <p class="section-desc">Cập nhật hoạt động ngoại khóa, sinh hoạt lớp và thông báo không phải bài tập.</p>' +
       "      </div>" +
+      '      <a href="#notices" class="btn btn-secondary btn-sm" data-cursor="Thông báo">Xem &amp; đăng thông báo →</a>' +
       "    </div>" +
       '    <div class="grid-3">' + announcementsHtml + "</div>" +
       "  </section>" +

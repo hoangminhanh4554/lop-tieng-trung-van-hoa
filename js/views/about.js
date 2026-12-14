@@ -89,8 +89,8 @@
       '    <div class="grid-3">' + pillarsHtml + "</div>" +
       "  </section>" +
       '  <section class="section-block">' +
-      '    <div class="section-head"><div><h2 class="section-title">Thời Khóa Biểu Tuần <span class="zh-display">课程表</span></h2><p class="section-desc">Lịch học cố định kèm buổi sinh hoạt văn hóa cuối tuần.</p></div></div>' +
-      '    <div class="table-wrap"><table class="class-table"><thead><tr><th>Thứ</th><th>Khung giờ</th><th>Nội dung học</th><th>Địa điểm</th><th>Phụ trách</th></tr></thead><tbody>' +
+      '    <div class="section-head"><div><h2 class="section-title">Thời Khóa Biểu Học kì 1 (Lớp C5 · GVCN: Thu Hằng) <span class="zh-display">课程表</span></h2><p class="section-desc">Xem đầy đủ cả Học kì 1 và Học kì 2 trong mục Lịch học.</p></div><a href="#schedule" class="btn btn-secondary btn-sm" data-cursor="Lịch học">Xem cả HK1 &amp; HK2 →</a></div>' +
+      '    <div class="table-wrap"><table class="class-table"><thead><tr><th>Thứ</th><th>Tiết học</th><th>Môn học</th><th>Địa điểm (ĐĐ)</th><th>Phụ trách (GV)</th></tr></thead><tbody>' +
       scheduleRowsHtml +
       "</tbody></table></div>" +
       "  </section>" +

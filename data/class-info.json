@@ -6,11 +6,6 @@
   },
   "tagline": "Cổng thông tin tập thể lớp 26C5 (QH2026F126C5): thư mục tài liệu, danh sách 29 thành viên, bài tập link Google Form, thông báo bài tập và từ điển tiếng Trung.",
   "semester": "Khóa QH2026 · Lớp 26C5",
-  "scheduleNotice": {
-    "status": "Chờ cập nhật chính thức",
-    "updatedAt": "13/12/2026",
-    "message": "Thời khóa biểu chính thức cho đợt học mới đang được giảng viên và ban cán sự thống nhất. Bảng dưới đây là khung giờ dự kiến để lớp tham khảo và sẽ được cập nhật ngay khi chốt phòng học."
-  },
   "heroQuotes": [
     {
       "zh": "学而时习之，不亦说乎？",
@@ -38,7 +33,7 @@
     }
   ],
   "overview": {
-    "mission": "Xây dựng môi trường học tiếng Trung thực tế, sinh động và giàu chiều sâu văn hóa. Không chỉ dừng ở ngữ pháp hay chứng chỉ HSK, mỗi thành viên được khuyến khích hiểu hồn chữ Hán, giao tiếp tự tin và trải nghiệm nghệ thuật truyền thống Trung Hoa.",
+    "mission": "Xây dựng môi trường học tiếng Trung thực tế, sinh động và giàu chiều sâu văn hóa cho tập thể lớp 26C5. Không chỉ dừng ở ngữ pháp hay chứng chỉ HSK, mỗi thành viên được khuyến khích hiểu hồn chữ Hán, giao tiếp tự tin và trải nghiệm nghệ thuật truyền thống Trung Hoa.",
     "pillars": [
       {
         "zh": "听 · 说 · 读 · 写",
@@ -60,61 +55,151 @@
       }
     ]
   },
-  "announcements": [
-    {
-      "id": "ann-1",
-      "date": "12/12/2026",
-      "tag": "Học tập",
-      "title": "Cập nhật bộ 150 từ vựng HSK 1 & File nghe bài 1–5",
-      "detail": "Tài liệu mới đã được sắp xếp trong Thư mục Học tập > Giáo trình & HSK. Cả lớp tải về ôn tập trước buổi kiểm tra phát âm tuần tới."
+  "scheduleNotice": {
+    "status": "Đã cập nhật lịch HK1 & HK2 (Lớp C5 · GVCN: Thu Hằng)",
+    "updatedAt": "14/12/2026",
+    "message": "Lịch học chính thức theo từng tiết (HK1: Tiết 10–12; HK2: Tiết 7–9). Một số ô Địa điểm (ĐĐ) bị cắt ở mép dưới ảnh chụp sẽ được điền bổ sung khi xác nhận lại."
+  },
+  "schedulesBySemester": {
+    "hk1": {
+      "label": "Học kì 1",
+      "labelZh": "第一学期",
+      "homeroomTeacher": "Thu Hằng",
+      "classCode": "C5 · NN",
+      "note": "Khung giờ: Tiết 10 – 12 (Thứ Hai đến Thứ Sáu). Dòng ĐĐ (địa điểm) của HK1 đang chờ bổ sung từ bản đầy đủ.",
+      "slots": [
+        {
+          "day": "Thứ Hai",
+          "dayZh": "星期一 · Xīngqīyī",
+          "periods": "Tiết 10 – 12",
+          "subject": "Tiếng TQ 1A",
+          "instructor": "GV: Thu Lan",
+          "room": "Đang cập nhật ĐĐ"
+        },
+        {
+          "day": "Thứ Ba",
+          "dayZh": "星期二 · Xīngqī'èr",
+          "periods": "Tiết 10 – 12",
+          "subject": "Tiếng TQ 1B",
+          "instructor": "GV: Thu Lan",
+          "room": "Đang cập nhật ĐĐ"
+        },
+        {
+          "day": "Thứ Tư",
+          "dayZh": "星期三 · Xīngqīsān",
+          "periods": "Tiết 10 – 12",
+          "subject": "Tiếng TQ cơ bản",
+          "instructor": "GV: Minh Tường",
+          "room": "Đang cập nhật ĐĐ"
+        },
+        {
+          "day": "Thứ Năm",
+          "dayZh": "星期四 · Xīngqīsì",
+          "periods": "Tiết 10 – 12",
+          "subject": "Tiếng TQ 1A",
+          "instructor": "GV: Thu Hằng",
+          "room": "Đang cập nhật ĐĐ"
+        },
+        {
+          "day": "Thứ Sáu",
+          "dayZh": "星期五 · Xīngqīwǔ",
+          "periods": "Tiết 10 – 12",
+          "subject": "Tiếng TQ 1B",
+          "instructor": "GV: Thu Hằng",
+          "room": "Đang cập nhật ĐĐ"
+        }
+      ]
     },
-    {
-      "id": "ann-2",
-      "date": "18/12/2026",
-      "tag": "Sự kiện văn hóa",
-      "title": "Workshop Viết Thư Pháp & Làm Đèn Lồng Đón Đông Chí",
-      "detail": "Thời gian: 14:30 Thứ Bảy tại phòng sinh hoạt CLB. Ban hậu cần đã chuẩn bị sẵn giấy tuyên chỉ, nghiên mực và bút lông."
-    },
-    {
-      "id": "ann-3",
-      "date": "22/12/2026",
-      "tag": "Thông báo lớp",
-      "title": "Bình chọn cặp đôi luyện nói (Language Buddy) theo tổ",
-      "detail": "Các tổ trưởng rà soát danh sách thành viên trong mục Thành viên lớp và gửi lịch luyện nói 15 phút mỗi tối về cho lớp trưởng."
+    "hk2": {
+      "label": "Học kì 2",
+      "labelZh": "第二学期",
+      "homeroomTeacher": "Thu Hằng",
+      "classCode": "C5 · NN",
+      "note": "Khung giờ: Tiết 7 – 9 (Thứ Hai đến Thứ Sáu). Vui lòng kiểm tra lại số phòng bị khuất mép dưới ảnh nếu có sai lệch.",
+      "slots": [
+        {
+          "day": "Thứ Hai",
+          "dayZh": "星期一 · Xīngqīyī",
+          "periods": "Tiết 7 – 9",
+          "subject": "Tiếng TQ 2B",
+          "instructor": "GV: Thu Lan",
+          "room": "108C1 (cần xác nhận)"
+        },
+        {
+          "day": "Thứ Ba",
+          "dayZh": "星期二 · Xīngqī'èr",
+          "periods": "Tiết 7 – 9",
+          "subject": "Tiếng TQ 2A",
+          "instructor": "GV: Thu Lan",
+          "room": "102C1 (cần xác nhận)"
+        },
+        {
+          "day": "Thứ Tư",
+          "dayZh": "星期三 · Xīngqīsān",
+          "periods": "Tiết 7 – 9",
+          "subject": "Tiếng TQ cơ bản",
+          "instructor": "GV: Minh Tường",
+          "room": "107C1 (cần xác nhận)"
+        },
+        {
+          "day": "Thứ Năm",
+          "dayZh": "星期四 · Xīngqīsì",
+          "periods": "Tiết 7 – 9",
+          "subject": "Tiếng TQ 2B",
+          "instructor": "GV: Thu Hằng",
+          "room": "203C1 (cần xác nhận)"
+        },
+        {
+          "day": "Thứ Sáu",
+          "dayZh": "星期五 · Xīngqīwǔ",
+          "periods": "Tiết 7 – 9",
+          "subject": "Tiếng TQ 2A",
+          "instructor": "GV: Thu Hằng",
+          "room": "202C1 (cần xác nhận)"
+        }
+      ]
     }
-  ],
+  },
   "schedule": [
     {
       "day": "Thứ Hai",
       "dayZh": "星期一 · Xīngqīyī",
-      "time": "18:30 – 20:30",
-      "subject": "Ngữ âm & Giao tiếp cơ bản",
-      "room": "Phòng 302 – Nhà B",
-      "instructor": "Cô Nguyễn Minh Anh"
+      "time": "Tiết 10 – 12",
+      "subject": "Tiếng TQ 1A",
+      "room": "Đang cập nhật ĐĐ",
+      "instructor": "GV: Thu Lan"
+    },
+    {
+      "day": "Thứ Ba",
+      "dayZh": "星期二 · Xīngqī'èr",
+      "time": "Tiết 10 – 12",
+      "subject": "Tiếng TQ 1B",
+      "room": "Đang cập nhật ĐĐ",
+      "instructor": "GV: Thu Lan"
     },
     {
       "day": "Thứ Tư",
       "dayZh": "星期三 · Xīngqīsān",
-      "time": "18:30 – 20:30",
-      "subject": "Chữ Hán, Bộ thủ & Ngữ pháp HSK",
-      "room": "Phòng 302 – Nhà B",
-      "instructor": "Thầy Trần Gia Huy"
+      "time": "Tiết 10 – 12",
+      "subject": "Tiếng TQ cơ bản",
+      "room": "Đang cập nhật ĐĐ",
+      "instructor": "GV: Minh Tường"
+    },
+    {
+      "day": "Thứ Năm",
+      "dayZh": "星期四 · Xīngqīsì",
+      "time": "Tiết 10 – 12",
+      "subject": "Tiếng TQ 1A",
+      "instructor": "GV: Thu Hằng",
+      "room": "Đang cập nhật ĐĐ"
     },
     {
       "day": "Thứ Sáu",
       "dayZh": "星期五 · Xīngqīwǔ",
-      "time": "19:00 – 21:00",
-      "subject": "Đọc hiểu báo chí & Phản xạ nghe nói",
-      "room": "Online / Phòng Lab 204",
-      "instructor": "Cô Nguyễn Minh Anh"
-    },
-    {
-      "day": "Thứ Bảy",
-      "dayZh": "星期六 · Xīngqīliù",
-      "time": "14:30 – 16:30",
-      "subject": "Góc Văn hóa Trung Hoa (Thư pháp, Trà đạo, Phim)",
-      "room": "Không gian Văn hóa Á Đông",
-      "instructor": "Ban Chuyên môn & Khách mời"
+      "time": "Tiết 10 – 12",
+      "subject": "Tiếng TQ 1B",
+      "room": "Đang cập nhật ĐĐ",
+      "instructor": "GV: Thu Hằng"
     }
   ],
   "milestones": [
@@ -122,7 +207,7 @@
       "period": "Tháng 09/2026",
       "title": "Khai giảng & Nhập môn Ngữ âm Pinyin",
       "zh": "开学典礼 · Kāixué Diǎnlǐ",
-      "desc": "Làm quen 21 thanh mẫu, 36 vận mẫu, 4 thanh điệu và đặt tên tiếng Trung cho từng thành viên."
+      "desc": "Làm quen thanh mẫu, vận mẫu, 4 thanh điệu và đặt tên tiếng Trung cho 29 thành viên lớp 26C5."
     },
     {
       "period": "Tháng 10/2026",
@@ -132,15 +217,15 @@
     },
     {
       "period": "Tháng 12/2026",
-      "title": "Hoàn thành chuyên đề HSK 1–2 & Tổng hợp kho tài liệu",
+      "title": "Tổng hợp kho tài liệu & Bài tập Link HK1",
       "zh": "阶段总结 · Jiēduàn Zǒngjié",
-      "desc": "Ra mắt Cổng thông tin lớp học để chia sẻ giáo trình, file nghe và hồ sơ thành viên."
+      "desc": "Ra mắt Cổng thông tin lớp 26C5 tổng hợp toàn bộ bài tập link, file nghe, lịch học HK1–HK2 và thành viên."
     },
     {
-      "period": "Tháng 02/2027",
-      "title": "Lễ hội Xuân & Cuộc thi Hùng biện Song ngữ",
-      "zh": "新春双语演讲赛 · Xīnchūn Yǎnjiǎngsài",
-      "desc": "Thử sức kể câu chuyện văn hóa Việt – Trung bằng tiếng phổ thông trước hội đồng giảng viên."
+      "period": "Học kì 2 · 2027",
+      "title": "Chuyển sang chương trình Tiếng TQ 2A & 2B",
+      "zh": "新学期启航 · Xīn Xuéqī Qǐháng",
+      "desc": "Học khung tiết 7–9 từ Thứ Hai đến Thứ Sáu cùng GVCN Thu Hằng, GV Thu Lan và GV Minh Tường."
     }
   ]
 }

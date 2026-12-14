@@ -1,0 +1,32 @@
+[
+  {
+    "id": "nt-01",
+    "title": "Workshop Viết Thư Pháp & Làm Đèn Lồng Đón Đông Chí",
+    "category": "Hoạt động văn hóa",
+    "date": "19/12/2026 · 14:30",
+    "location": "Không gian Văn hóa Á Đông",
+    "pinned": true,
+    "summary": "Buổi sinh hoạt ngoại khóa cuối tháng dành cho toàn thể lớp 26C5: trải nghiệm viết chữ Phúc bằng bút lông và giao lưu văn hóa lễ Đông Chí.",
+    "details": "Ban hậu cần đã chuẩn bị sẵn giấy tuyên chỉ, nghiên mực và bút lông. Các bạn đăng ký tham gia tại nhóm lớp trước thứ Năm để chuẩn bị đủ dụng cụ."
+  },
+  {
+    "id": "nt-02",
+    "title": "Lịch ghép cặp luyện nói (Language Buddy) giữa các thành viên",
+    "category": "Sinh hoạt lớp",
+    "date": "21/12/2026",
+    "location": "Online / Nhóm tổ",
+    "pinned": false,
+    "summary": "Các tổ trưởng rà soát danh sách 29 thành viên trong mục Thành viên lớp để ghép cặp luyện phản xạ hội thoại 15 phút mỗi tối.",
+    "details": "Ưu tiên ghép cặp giữa các bạn đã học qua HSK1–4 với các bạn mới làm quen tiếng Trung từ đầu để hỗ trợ phát âm."
+  },
+  {
+    "id": "nt-03",
+    "title": "Lưu ý tổng hợp điểm rèn luyện & hoạt động ngoại khóa Học kì 1",
+    "category": "Nhắc nhở chung",
+    "date": "25/12/2026",
+    "location": "Nộp minh chứng qua Ban Cán Sự",
+    "pinned": false,
+    "summary": "Các bạn rà soát lại minh chứng tham gia sự kiện khoa, CLB và hoạt động tình nguyện để lớp trưởng tổng hợp trước kỳ nghỉ.",
+    "details": "Ảnh chụp hoặc giấy xác nhận gửi về thư mục tổng hợp của lớp, ghi rõ Mã SV và Họ tên."
+  }
+]

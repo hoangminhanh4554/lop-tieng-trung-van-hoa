@@ -24,14 +24,16 @@
       loadJsonWithFallback("data/folders.json", bundled.folders),
       loadJsonWithFallback("data/members.json", bundled.members),
       loadJsonWithFallback("data/homework.json", bundled.homework),
-      loadJsonWithFallback("data/form-links.json", bundled.formLinks)
+      loadJsonWithFallback("data/form-links.json", bundled.formLinks),
+      loadJsonWithFallback("data/notices.json", bundled.notices)
     ]).then(function (results) {
       return {
         classInfo: results[0] || {},
         folders: results[1] || [],
         members: results[2] || [],
         homework: results[3] || [],
-        formLinks: results[4] || { sharedLinks: [], lessons: [] }
+        formLinks: results[4] || { sharedLinks: [], lessons: [] },
+        notices: results[5] || []
       };
     });
   }
@@ -41,7 +43,7 @@
     var parts = raw.split("/");
     var route = parts[0] || "home";
     var param = parts[1] || "";
-    if (["home", "about", "homework", "form-links", "schedule", "folders", "dictionary", "members"].indexOf(route) === -1) {
+    if (["home", "about", "homework", "form-links", "notices", "schedule", "folders", "dictionary", "members"].indexOf(route) === -1) {
       route = "home";
     }
     return { route: route, param: param };
@@ -72,6 +74,8 @@
       global.ClassHomeworkView.render(appEl, appData);
     } else if (parsed.route === "form-links") {
       global.ClassFormLinksView.render(appEl, appData);
+    } else if (parsed.route === "notices") {
+      global.ClassNoticesView.render(appEl, appData);
     } else if (parsed.route === "schedule") {
       global.ClassScheduleView.render(appEl, appData);
     } else if (parsed.route === "folders") {
